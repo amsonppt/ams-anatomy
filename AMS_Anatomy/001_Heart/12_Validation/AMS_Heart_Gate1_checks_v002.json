@@ -1,0 +1,139 @@
+{
+  "objects": {
+    "AMS_HRT_Cardiac_Veins_LOD0": {
+      "vertices": 435074,
+      "faces": 435066,
+      "triangles_equiv": 870132,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "connected_parts": 4,
+      "smallest_parts": [
+        17062,
+        23116,
+        172400,
+        222488
+      ],
+      "surface_area_mm2": 5584,
+      "enclosed_volume_ml": 7.8,
+      "bbox_mm": [
+        [
+          -39.7,
+          -38.4,
+          -46.2
+        ],
+        [
+          42.7,
+          44.7,
+          34.9
+        ]
+      ]
+    },
+    "AMS_HRT_Coronary_Arteries_LOD0": {
+      "vertices": 576984,
+      "faces": 576986,
+      "triangles_equiv": 1153972,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "connected_parts": 1,
+      "smallest_parts": [
+        576986
+      ],
+      "surface_area_mm2": 5426,
+      "enclosed_volume_ml": 3.4,
+      "bbox_mm": [
+        [
+          -42.6,
+          -36.0,
+          -46.6
+        ],
+        [
+          49.0,
+          37.6,
+          40.3
+        ]
+      ]
+    },
+    "AMS_HRT_Epicardial_Fat_LOD0": {
+      "vertices": 236222,
+      "faces": 236216,
+      "triangles_equiv": 472432,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "connected_parts": 3,
+      "smallest_parts": [
+        51040,
+        67168,
+        118008
+      ],
+      "surface_area_mm2": 9563,
+      "enclosed_volume_ml": 14.0,
+      "bbox_mm": [
+        [
+          -47.8,
+          -37.3,
+          -44.9
+        ],
+        [
+          44.3,
+          42.8,
+          43.4
+        ]
+      ]
+    },
+    "AMS_HRT_Heart_Surface_LOD0": {
+      "vertices": 1215044,
+      "faces": 1215054,
+      "triangles_equiv": 2430108,
+      "non_manifold_edges": 0,
+      "boundary_edges": 0,
+      "connected_parts": 1,
+      "smallest_parts": [
+        1215054
+      ],
+      "surface_area_mm2": 74661,
+      "enclosed_volume_ml": 552.9,
+      "bbox_mm": [
+        [
+          -61.1,
+          -46.9,
+          -46.2
+        ],
+        [
+          61.6,
+          78.6,
+          142.4
+        ]
+      ]
+    }
+  },
+  "anatomy": {
+    "RV_share_of_anterior_ventricular_projection": 0.756,
+    "apex_point_mm": [
+      45.3,
+      -27.1,
+      -42.6
+    ],
+    "apex_formed_by": "LV",
+    "LV_share_of_apical_8mm_cap_area": 1.0,
+    "LV_share_of_left_border_area": 0.721,
+    "surface_centroids_mm": {
+      "Left_Atrium": [
+        -0.6,
+        36.0,
+        28.5
+      ],
+      "Right_Atrium": [
+        -40.3,
+        12.6,
+        21.0
+      ],
+      "Ventricles": [
+        12.5,
+        -5.7,
+        -12.6
+      ]
+    },
+    "LA_is_most_posterior_chamber": true,
+    "apex_tip_spread_mm": 0.26
+  }
+}

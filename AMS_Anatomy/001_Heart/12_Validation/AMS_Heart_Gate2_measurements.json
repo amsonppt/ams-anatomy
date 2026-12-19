@@ -1,0 +1,110 @@
+{
+ "LV_free": {
+  "n_rays": 256,
+  "median_mm": 9.45,
+  "p10": 7.9,
+  "p90": 12.600000000000001,
+  "min": 7.2,
+  "max": 23.2,
+  "by_level_median": {
+   "15": 10.0,
+   "25": 10.1,
+   "35": 9.5,
+   "45": 8.4,
+   "55": 8.6,
+   "65": 8.1
+  }
+ },
+ "IVS": {
+  "n_rays": 173,
+  "median_mm": 9.8,
+  "p10": 8.1,
+  "p90": 10.5,
+  "min": 3.2,
+  "max": 18.7,
+  "by_level_median": {
+   "15": 10.1,
+   "25": 10.4,
+   "35": 10.0,
+   "45": 9.2,
+   "55": 9.0,
+   "65": 8.3
+  }
+ },
+ "RV_free": {
+  "n_rays": 173,
+  "median_mm": 3.8,
+  "p10": 3.6,
+  "p90": 5.980000000000001,
+  "min": 0.0,
+  "max": 18.7,
+  "by_level_median": {
+   "15": 3.6,
+   "25": 4.199999999999999,
+   "35": 4.5,
+   "45": 4.5,
+   "55": 3.6,
+   "65": 3.6
+  }
+ },
+ "blood_components": {
+  "count": 11,
+  "largest": [
+   {
+    "ml": 192.3,
+    "groups": [
+     "AO",
+     "LA",
+     "LV"
+    ]
+   },
+   {
+    "ml": 173.96,
+    "groups": [
+     "PA",
+     "RA",
+     "RV"
+    ]
+   },
+   {
+    "ml": 0.0,
+    "groups": [
+     "RV"
+    ]
+   },
+   {
+    "ml": 0.0,
+    "groups": [
+     "AO"
+    ]
+   },
+   {
+    "ml": 0.0,
+    "groups": [
+     "RV"
+    ]
+   },
+   {
+    "ml": 0.0,
+    "groups": [
+     "RV"
+    ]
+   }
+  ],
+  "n_under_0.05ml": 9
+ },
+ "blood_volume_ml_by_group": {
+  "LV": 68.7,
+  "RV": 79.5,
+  "RA": 49.7,
+  "LA": 49.7,
+  "AO": 73.9,
+  "PA": 44.7
+ },
+ "tissue_ml_grid": 230.5,
+ "septal_separation_mm_0.8mm_grid": {
+  "fossa_ovalis": 3.67,
+  "membranous_septum": Infinity,
+  "min_left_right_separation_anywhere": 2.88
+ }
+}

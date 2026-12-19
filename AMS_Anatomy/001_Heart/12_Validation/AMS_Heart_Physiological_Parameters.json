@@ -1,0 +1,920 @@
+{
+ "model": "AMS_Heart_Animated (v007 motion, approved Gate 4) with Stage 12 v008 physiology, conduction and blood flow",
+ "date": "2026-12-18",
+ "targets_from_brief": {
+  "heart_rate_bpm": 75,
+  "cycle_ms": 800,
+  "EDV_ml": 120,
+  "ESV_ml": 50,
+  "SV_ml": 70,
+  "EF_pct": 58
+ },
+ "clock": {
+  "fps": 60,
+  "frames_per_cycle": 48,
+  "phases_ms": [
+   {
+    "name": "Atrial systole",
+    "start": 0,
+    "end": 100
+   },
+   {
+    "name": "Isovolumetric contraction",
+    "start": 100,
+    "end": 150
+   },
+   {
+    "name": "Rapid ejection",
+    "start": 150,
+    "end": 270
+   },
+   {
+    "name": "Reduced ejection",
+    "start": 270,
+    "end": 420
+   },
+   {
+    "name": "Isovolumetric relaxation",
+    "start": 420,
+    "end": 500
+   },
+   {
+    "name": "Rapid filling",
+    "start": 500,
+    "end": 620
+   },
+   {
+    "name": "Reduced filling (diastasis)",
+    "start": 620,
+    "end": 800
+   }
+  ],
+  "events_ms": {
+   "AV valves close (S1)": 100,
+   "Semilunar valves open": 150,
+   "Semilunar valves close (S2)": 420,
+   "AV valves open": 500
+  },
+  "waveforms_keyframes": {
+   "contract": [
+    [
+     0,
+     0.2
+    ],
+    [
+     50,
+     0.12
+    ],
+    [
+     100,
+     0.0
+    ],
+    [
+     125,
+     0.01
+    ],
+    [
+     150,
+     0.03
+    ],
+    [
+     200,
+     0.36
+    ],
+    [
+     270,
+     0.72
+    ],
+    [
+     340,
+     0.92
+    ],
+    [
+     420,
+     1.0
+    ],
+    [
+     460,
+     0.99
+    ],
+    [
+     500,
+     0.97
+    ],
+    [
+     560,
+     0.62
+    ],
+    [
+     620,
+     0.3
+    ],
+    [
+     700,
+     0.23
+    ],
+    [
+     800,
+     0.2
+    ]
+   ],
+   "twist": [
+    [
+     0,
+     0.03
+    ],
+    [
+     100,
+     0.0
+    ],
+    [
+     150,
+     0.15
+    ],
+    [
+     270,
+     0.62
+    ],
+    [
+     420,
+     1.0
+    ],
+    [
+     460,
+     0.8
+    ],
+    [
+     500,
+     0.55
+    ],
+    [
+     560,
+     0.22
+    ],
+    [
+     650,
+     0.06
+    ],
+    [
+     800,
+     0.03
+    ]
+   ],
+   "atrial": [
+    [
+     0,
+     0.0
+    ],
+    [
+     40,
+     0.55
+    ],
+    [
+     80,
+     1.0
+    ],
+    [
+     110,
+     0.45
+    ],
+    [
+     150,
+     0.0
+    ],
+    [
+     300,
+     -0.4
+    ],
+    [
+     450,
+     -0.62
+    ],
+    [
+     500,
+     -0.6
+    ],
+    [
+     560,
+     -0.12
+    ],
+    [
+     650,
+     0.0
+    ],
+    [
+     800,
+     0.0
+    ]
+   ],
+   "pulse": [
+    [
+     0,
+     0.06
+    ],
+    [
+     100,
+     0.02
+    ],
+    [
+     150,
+     0.0
+    ],
+    [
+     230,
+     0.82
+    ],
+    [
+     300,
+     1.0
+    ],
+    [
+     400,
+     0.8
+    ],
+    [
+     420,
+     0.74
+    ],
+    [
+     440,
+     0.8
+    ],
+    [
+     600,
+     0.35
+    ],
+    [
+     800,
+     0.06
+    ]
+   ],
+   "av_open": [
+    [
+     0,
+     0.7
+    ],
+    [
+     30,
+     1.0
+    ],
+    [
+     80,
+     0.85
+    ],
+    [
+     100,
+     0.0
+    ],
+    [
+     500,
+     0.0
+    ],
+    [
+     530,
+     1.0
+    ],
+    [
+     620,
+     0.85
+    ],
+    [
+     700,
+     0.65
+    ],
+    [
+     800,
+     0.7
+    ]
+   ],
+   "sl_open": [
+    [
+     0,
+     0.0
+    ],
+    [
+     150,
+     0.0
+    ],
+    [
+     172,
+     1.0
+    ],
+    [
+     300,
+     0.95
+    ],
+    [
+     400,
+     0.72
+    ],
+    [
+     420,
+     0.0
+    ],
+    [
+     800,
+     0.0
+    ]
+   ]
+  },
+  "note": "Keyframes on the empty AMS_Cardiac_Clock, Bezier auto-clamped with a Cycles modifier; every shape key reads it through a driver."
+ },
+ "measured_on_model": {
+  "method": "Blood voxels of the rest model (0.8 mm grid) deformed by the full motion fields; volume = sum of local Jacobian determinants. Measured, not tuned to fit after the fact.",
+  "chambers": {
+   "LV": {
+    "max_ml": 68.6,
+    "min_ml": 29.6,
+    "stroke_ml": 38.9,
+    "ejection_fraction_pct": 56.8,
+    "frame_of_max": 7.0,
+    "frame_of_min": 26.0
+   },
+   "RV": {
+    "max_ml": 79.4,
+    "min_ml": 40.1,
+    "stroke_ml": 39.3,
+    "ejection_fraction_pct": 49.5,
+    "frame_of_max": 7.0,
+    "frame_of_min": 26.0
+   },
+   "LA": {
+    "max_ml": 63.1,
+    "min_ml": 43.3,
+    "stroke_ml": 19.8,
+    "ejection_fraction_pct": 31.3,
+    "frame_of_max": 27.0,
+    "frame_of_min": 6.0
+   },
+   "RA": {
+    "max_ml": 62.4,
+    "min_ml": 44.2,
+    "stroke_ml": 18.2,
+    "ejection_fraction_pct": 29.2,
+    "frame_of_max": 27.0,
+    "frame_of_min": 6.0
+   }
+  },
+  "LV_stroke_volume_scaled_to_EDV_120ml": 68.2,
+  "great_vessel_volume_range_ml": {
+   "AO": [
+    73.9,
+    84.7
+   ],
+   "PA": [
+    44.7,
+    51.5
+   ]
+  },
+  "coronary_gap_change_mm_by_frame": {
+   "1": {
+    "p50": 0.008,
+    "p99": 0.187,
+    "max": 0.515
+   },
+   "5": {
+    "p50": 0.006,
+    "p99": 0.453,
+    "max": 1.211
+   },
+   "26": {
+    "p50": 0.046,
+    "p99": 0.909,
+    "max": 2.428
+   },
+   "34": {
+    "p50": 0.03,
+    "p99": 0.609,
+    "max": 1.594
+   }
+  },
+  "semilunar_crown_rigid_fit_residual_mm": {
+   "Aortic_Valve_Annulus_Crown": {
+    "contract": 4.62,
+    "twist": 1.299,
+    "atrial": 0.412,
+    "pulse": 0.728
+   },
+   "Pulmonary_Valve_Annulus_Crown": {
+    "contract": 1.613,
+    "twist": 0.545,
+    "atrial": 0.401,
+    "pulse": 0.532
+   }
+  }
+ },
+ "motion_parameters": {
+  "T_MS": 800.0,
+  "FPS": 60,
+  "LONG_SHORT": 0.15,
+  "EPI_SHORT": 0.092,
+  "RV_BELLOWS": 0.32,
+  "RV_WALL_THICKEN": 0.35,
+  "BASE_RADIAL": 0.3,
+  "CAVITY_POW": 1.6,
+  "TWIST_BASE_DEG": -4.0,
+  "TWIST_APEX_DEG": 11.0,
+  "ATRIAL_SHORT": 0.11,
+  "APPENDAGE_SHORT": 0.17,
+  "ATRIAL_ROOF_U": -45.0,
+  "VESSEL_ATTACH_MM": 15.0,
+  "PULSE_MAIN": 0.05,
+  "PULSE_BRANCH": 0.03,
+  "BLEND_MM": 2.0
+ },
+ "verified": false,
+ "verification_note": "All values are from this model. Targets come from the brief; textbook ranges were not re-checked against a cited source in this stage, and no outside reviewer has checked the motion.",
+ "stage12": {
+  "note": "Representative textbook pressures, a synthetic ECG and synthetic heart sounds tied to the same 800 ms clock. Volumes are the model's own. Not patient data, not a fluid or electrophysiology simulation.",
+  "events_ms": {
+   "AV valves close (S1: M1, T1)": 100,
+   "Semilunar valves open": 150,
+   "Semilunar valves close (S2: A2, P2)": 420,
+   "AV valves open": 500
+  },
+  "ecg_events_ms": {
+   "P wave onset": 690.0,
+   "QRS onset": 50,
+   "R peak": 86,
+   "QRS end": 140,
+   "T peak": 340,
+   "T end": 430
+  },
+  "activation_ms": {
+   "SA node": [
+    -110,
+    -105
+   ],
+   "Atrial myocardium (right)": [
+    -108,
+    -55
+   ],
+   "Atrial myocardium (left)": [
+    -90,
+    -30
+   ],
+   "Internodal pathways": [
+    -108,
+    -80
+   ],
+   "AV node": [
+    -80,
+    20
+   ],
+   "Bundle of His": [
+    20,
+    35
+   ],
+   "Right bundle branch": [
+    35,
+    52
+   ],
+   "Left bundle branch": [
+    35,
+    50
+   ],
+   "Purkinje network": [
+    45,
+    85
+   ],
+   "Ventricular myocardium": [
+    50,
+    140
+   ],
+   "Ventricular repolarisation": [
+    290,
+    430
+   ]
+  },
+  "heart_sounds": [
+   {
+    "name": "M1",
+    "ms": 100
+   },
+   {
+    "name": "T1",
+    "ms": 122
+   },
+   {
+    "name": "A2",
+    "ms": 420
+   },
+   {
+    "name": "P2",
+    "ms": 440
+   }
+  ],
+  "pressure_keyframes_mmHg": {
+   "LV": [
+    [
+     0,
+     6
+    ],
+    [
+     60,
+     10
+    ],
+    [
+     80,
+     10.3
+    ],
+    [
+     100,
+     10.5
+    ],
+    [
+     125,
+     40
+    ],
+    [
+     150,
+     80.5
+    ],
+    [
+     200,
+     111
+    ],
+    [
+     250,
+     120
+    ],
+    [
+     300,
+     117
+    ],
+    [
+     380,
+     105
+    ],
+    [
+     420,
+     98
+    ],
+    [
+     450,
+     55
+    ],
+    [
+     480,
+     22
+    ],
+    [
+     500,
+     11
+    ],
+    [
+     530,
+     3
+    ],
+    [
+     620,
+     3.5
+    ],
+    [
+     700,
+     4.5
+    ],
+    [
+     800,
+     6
+    ]
+   ],
+   "Aorta": [
+    [
+     0,
+     84
+    ],
+    [
+     100,
+     81
+    ],
+    [
+     150,
+     80
+    ],
+    [
+     200,
+     108
+    ],
+    [
+     250,
+     118
+    ],
+    [
+     300,
+     116
+    ],
+    [
+     380,
+     104
+    ],
+    [
+     420,
+     98
+    ],
+    [
+     432,
+     92
+    ],
+    [
+     447,
+     97
+    ],
+    [
+     520,
+     94
+    ],
+    [
+     650,
+     88
+    ],
+    [
+     800,
+     84
+    ]
+   ],
+   "LA": [
+    [
+     0,
+     7
+    ],
+    [
+     60,
+     11
+    ],
+    [
+     80,
+     10.8
+    ],
+    [
+     100,
+     10.4
+    ],
+    [
+     125,
+     9.5
+    ],
+    [
+     200,
+     4
+    ],
+    [
+     300,
+     6
+    ],
+    [
+     420,
+     10
+    ],
+    [
+     480,
+     12
+    ],
+    [
+     500,
+     11.5
+    ],
+    [
+     560,
+     6
+    ],
+    [
+     650,
+     6
+    ],
+    [
+     800,
+     7
+    ]
+   ],
+   "RV": [
+    [
+     0,
+     3
+    ],
+    [
+     60,
+     4.5
+    ],
+    [
+     100,
+     5.6
+    ],
+    [
+     125,
+     9
+    ],
+    [
+     150,
+     11.5
+    ],
+    [
+     230,
+     25
+    ],
+    [
+     300,
+     24
+    ],
+    [
+     420,
+     15.9
+    ],
+    [
+     435,
+     11
+    ],
+    [
+     450,
+     8.5
+    ],
+    [
+     480,
+     7.0
+    ],
+    [
+     500,
+     5.4
+    ],
+    [
+     530,
+     2.2
+    ],
+    [
+     620,
+     2
+    ],
+    [
+     800,
+     3
+    ]
+   ],
+   "Pulmonary artery": [
+    [
+     0,
+     13
+    ],
+    [
+     100,
+     11.5
+    ],
+    [
+     150,
+     11
+    ],
+    [
+     230,
+     24
+    ],
+    [
+     300,
+     23
+    ],
+    [
+     420,
+     16.2
+    ],
+    [
+     432,
+     14.6
+    ],
+    [
+     447,
+     15.2
+    ],
+    [
+     600,
+     13.5
+    ],
+    [
+     800,
+     13
+    ]
+   ],
+   "RA": [
+    [
+     0,
+     4
+    ],
+    [
+     60,
+     7
+    ],
+    [
+     100,
+     5.5
+    ],
+    [
+     125,
+     5.5
+    ],
+    [
+     200,
+     2
+    ],
+    [
+     420,
+     5
+    ],
+    [
+     480,
+     6
+    ],
+    [
+     500,
+     5.6
+    ],
+    [
+     560,
+     3
+    ],
+    [
+     800,
+     4
+    ]
+   ]
+  },
+  "consistency_checks": {
+   "mitral": {
+    "opens_ms": [
+     499
+    ],
+    "closes_ms": [
+     98
+    ],
+    "clock_open_ms": 500,
+    "clock_close_ms": 100,
+    "max_error_ms": 2
+   },
+   "tricuspid": {
+    "opens_ms": [
+     497
+    ],
+    "closes_ms": [
+     99
+    ],
+    "clock_open_ms": 500,
+    "clock_close_ms": 100,
+    "max_error_ms": 3
+   },
+   "aortic": {
+    "opens_ms": [
+     150
+    ],
+    "closes_ms": [
+     420
+    ],
+    "clock_open_ms": 150,
+    "clock_close_ms": 420,
+    "max_error_ms": 0
+   },
+   "pulmonary": {
+    "opens_ms": [
+     146
+    ],
+    "closes_ms": [
+     413
+    ],
+    "clock_open_ms": 150,
+    "clock_close_ms": 420,
+    "max_error_ms": 7
+   },
+   "volume_change_ml_during_isovolumetric_phases": {
+    "left isovolumetric contraction": 1.54,
+    "left isovolumetric relaxation": 0.69,
+    "right isovolumetric contraction": 1.57,
+    "right isovolumetric relaxation": 0.8
+   },
+   "ecg": {
+    "PR_ms": 160,
+    "QRS_ms": 90,
+    "QT_ms": 380,
+    "QTc_Bazett_ms": 425.0,
+    "Q_onset_to_S1_ms": 50,
+    "S2_vs_T_end_ms": -10
+   },
+   "stroke_volume_ml_model": {
+    "LV": 38.9,
+    "RV": 39.3
+   },
+   "cardiac_output_l_per_min_model": 2.92,
+   "note": "Isovolumetric volume change is the model's kinematic leakage, not flow: no blood is moved across a closed valve in the flow animation."
+  },
+  "blood_flow": {
+   "particles": 43561,
+   "frames": 144,
+   "stroke_volume_ml": {
+    "right": 38.0,
+    "left": 37.36
+   },
+   "chamber_volume_rest_ml": {
+    "RA": 25.6,
+    "RV": 69.2,
+    "LA": 31.4,
+    "LV": 64.4
+   },
+   "valve_crossings_while_closed": 0,
+   "loop_correction_max_lattice_spacings": 2.402
+  }
+ }
+}

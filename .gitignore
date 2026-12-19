@@ -1,0 +1,28 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Blender backups and OS clutter
+*.blend1
+*.blend2
+.DS_Store
+Thumbs.db
+
+# Files over GitHub's 100 MiB per-file limit (kept in the project folder, not in this repo)
+AMS_Anatomy/001_Heart/04_High_Resolution_Master/AMS_Heart_CrossSections_v003.blend
+AMS_Anatomy/001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v003.blend
+AMS_Anatomy/001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v005.blend
+AMS_Anatomy/001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v005_uv.blend
+AMS_Anatomy/001_Heart/08_Animation/Motion_Fields_v006/AMS_HRT_Coronary_Arteries_LOD0.npz
+AMS_Anatomy/001_Heart/08_Animation/Motion_Fields_v006/AMS_HRT_Heart_Tissue_LOD0.npz
+AMS_Anatomy/001_Heart/08_Animation/Motion_Fields_v007/AMS_HRT_Coronary_Arteries_LOD0.npz
+AMS_Anatomy/001_Heart/08_Animation/Motion_Fields_v007/AMS_HRT_Heart_Tissue_LOD0.npz
+AMS_Anatomy/001_Heart/11_Exports/Final_v008/AMS_Heart_HighResolution.glb
+AMS_Anatomy/001_Heart/11_Exports/Final_v008/AMS_Heart_LOD0_Master.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_CrossSections_v003_Gate2_APPROVED_2026-12-16.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003_Gate2_candidate.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003b_Gate2_APPROVED_2026-12-16.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003b_Gate2_candidate.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_DetailPass_candidate_2026-12-16.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_Gate3_APPROVED_2026-12-16.blend
+AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_uv_Gate3_APPROVED_2026-12-16.blend

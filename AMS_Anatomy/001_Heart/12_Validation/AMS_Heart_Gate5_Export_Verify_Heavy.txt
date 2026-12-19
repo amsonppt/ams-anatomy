@@ -1,0 +1,4 @@
+[22:55:00 rss 2.7 GB] OPENED AMS_Heart_LOD0_Master.blend {'size_MiB': 459.5, 'objects': 27, 'triangles': 15309640, 'shape_key_objects': 0, 'materials': 15, 'images': 0, 'actions': 0, 'open_s': 27.7}
+[22:55:34 rss 4.1 GB] OPENED AMS_Heart_HighResolution.glb {'size_MiB': 443.8, 'objects': 27, 'triangles': 15309640, 'shape_key_objects': 0, 'materials': 7, 'images': 12, 'actions': 0, 'open_s': 33.3}
+[22:56:10 rss 4.1 GB] OPENED AMS_Heart_Animated.blend {'size_MiB': 850.5, 'objects': 27, 'triangles': 15309640, 'shape_key_objects': 27, 'materials': 15, 'images': 0, 'actions': 1, 'open_s': 35.7}
+[22:56:58 rss 8.33 GB] OPENED AMS_Heart_CrossSections.blend {'size_MiB': 850.5, 'objects': 33, 'triangles': 15309712, 'shape_key_objects': 27, 'materials': 21, 'images': 0, 'actions': 1, 'open_s': 47.8}
