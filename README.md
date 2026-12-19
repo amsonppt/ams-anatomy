@@ -76,8 +76,8 @@ Each organ moves through review gates, and nothing goes forward until the gate i
 GitHub limits single files in a repository to 100 MiB. 17 files are above that size: the full-detail
 `.blend` masters and their checkpoints (196 to 460 MiB), the 444 MiB high-resolution GLB, and four
 motion-field `.npz` files. They are not in this repository yet, and `.gitignore` lists their paths.
-Everything in `11_Exports/Final_v008/` except `AMS_Heart_LOD0_Master.blend` and `AMS_Heart_HighResolution.glb`
-is here, and the scripts in `13_Source_Code/` rebuild the rest.
+Everything else in `11_Exports/Final_v008/`, including the app-ready GLB files and the lighter `.blend`
+files, is here.
 
 ## Roadmap
 
