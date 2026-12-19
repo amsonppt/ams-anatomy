@@ -1,0 +1,168 @@
+{
+ "Brachiocephalic_Trunk": {
+  "cut_point_mm": [
+   -15.3,
+   5.4,
+   114.7
+  ],
+  "kept_centreline_mm": 20.4,
+  "removed_centreline_mm": 28.4,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   216,
+   269
+  ],
+  "removed_verts": 47767,
+  "cap_tris": 485
+ },
+ "Left_Common_Carotid": {
+  "cut_point_mm": [
+   3.9,
+   21.9,
+   117.0
+  ],
+  "kept_centreline_mm": 17.1,
+  "removed_centreline_mm": 21.1,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   125,
+   157
+  ],
+  "removed_verts": 21368,
+  "cap_tris": 282
+ },
+ "Left_Subclavian": {
+  "cut_point_mm": [
+   17.3,
+   38.6,
+   114.1
+  ],
+  "kept_centreline_mm": 17.8,
+  "removed_centreline_mm": 22.6,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   167,
+   202
+  ],
+  "removed_verts": 29836,
+  "cap_tris": 369
+ },
+ "Superior_Vena_Cava": {
+  "cut_point_mm": [
+   -45.0,
+   2.9,
+   92.1
+  ],
+  "kept_centreline_mm": 58.5,
+  "removed_centreline_mm": 7.9,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   286,
+   312
+  ],
+  "removed_verts": 18948,
+  "cap_tris": 598
+ },
+ "Right_Pulmonary_Artery": {
+  "cut_point_mm": [
+   -48.7,
+   32.1,
+   60.7
+  ],
+  "kept_centreline_mm": 66.8,
+  "removed_centreline_mm": 11.4,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   286,
+   299
+  ],
+  "removed_verts": 26068,
+  "cap_tris": 585
+ },
+ "Left_Pulmonary_Artery": {
+  "cut_point_mm": [
+   40.7,
+   24.5,
+   72.2
+  ],
+  "kept_centreline_mm": 39.4,
+  "removed_centreline_mm": 18.7,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   301,
+   355
+  ],
+  "removed_verts": 44875,
+  "cap_tris": 656
+ },
+ "Right_Superior_Pulmonary_Vein": {
+  "cut_point_mm": [
+   -38.3,
+   45.0,
+   39.6
+  ],
+  "kept_centreline_mm": 26.5,
+  "removed_centreline_mm": 20.2,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   232,
+   260
+  ],
+  "removed_verts": 35527,
+  "cap_tris": 492
+ },
+ "Right_Inferior_Pulmonary_Vein": {
+  "cut_point_mm": [
+   -38.4,
+   48.2,
+   11.8
+  ],
+  "kept_centreline_mm": 26.3,
+  "removed_centreline_mm": 18.1,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   214,
+   257
+  ],
+  "removed_verts": 30367,
+  "cap_tris": 471
+ },
+ "Left_Superior_Pulmonary_Vein": {
+  "cut_point_mm": [
+   42.4,
+   45.7,
+   41.0
+  ],
+  "kept_centreline_mm": 24.5,
+  "removed_centreline_mm": 18.3,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   215,
+   258
+  ],
+  "removed_verts": 31576,
+  "cap_tris": 473
+ },
+ "Left_Inferior_Pulmonary_Vein": {
+  "cut_point_mm": [
+   42.5,
+   48.0,
+   13.0
+  ],
+  "kept_centreline_mm": 24.4,
+  "removed_centreline_mm": 16.2,
+  "boundary_loops": 2,
+  "loop_sizes": [
+   201,
+   249
+  ],
+  "removed_verts": 25878,
+  "cap_tris": 450
+ },
+ "_tissue": {
+  "verts": 2859048,
+  "faces": 2861594,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0
+ }
+}

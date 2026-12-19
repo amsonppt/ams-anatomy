@@ -1,0 +1,66 @@
+{
+ "mitral": {
+  "opens_ms": [
+   499
+  ],
+  "closes_ms": [
+   98
+  ],
+  "clock_open_ms": 500,
+  "clock_close_ms": 100,
+  "max_error_ms": 2
+ },
+ "tricuspid": {
+  "opens_ms": [
+   497
+  ],
+  "closes_ms": [
+   99
+  ],
+  "clock_open_ms": 500,
+  "clock_close_ms": 100,
+  "max_error_ms": 3
+ },
+ "aortic": {
+  "opens_ms": [
+   150
+  ],
+  "closes_ms": [
+   420
+  ],
+  "clock_open_ms": 150,
+  "clock_close_ms": 420,
+  "max_error_ms": 0
+ },
+ "pulmonary": {
+  "opens_ms": [
+   146
+  ],
+  "closes_ms": [
+   413
+  ],
+  "clock_open_ms": 150,
+  "clock_close_ms": 420,
+  "max_error_ms": 7
+ },
+ "volume_change_ml_during_isovolumetric_phases": {
+  "left isovolumetric contraction": 1.54,
+  "left isovolumetric relaxation": 0.69,
+  "right isovolumetric contraction": 1.57,
+  "right isovolumetric relaxation": 0.8
+ },
+ "ecg": {
+  "PR_ms": 160,
+  "QRS_ms": 90,
+  "QT_ms": 380,
+  "QTc_Bazett_ms": 425.0,
+  "Q_onset_to_S1_ms": 50,
+  "S2_vs_T_end_ms": -10
+ },
+ "stroke_volume_ml_model": {
+  "LV": 38.9,
+  "RV": 39.3
+ },
+ "cardiac_output_l_per_min_model": 2.92,
+ "note": "Isovolumetric volume change is the model's kinematic leakage, not flow: no blood is moved across a closed valve in the flow animation."
+}

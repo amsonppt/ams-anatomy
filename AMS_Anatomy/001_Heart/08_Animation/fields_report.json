@@ -1,0 +1,331 @@
+{
+ "parameters": {
+  "T_MS": 800.0,
+  "FPS": 60,
+  "LONG_SHORT": 0.15,
+  "EPI_SHORT": 0.092,
+  "RV_BELLOWS": 0.32,
+  "RV_WALL_THICKEN": 0.35,
+  "BASE_RADIAL": 0.3,
+  "CAVITY_POW": 1.6,
+  "TWIST_BASE_DEG": -4.0,
+  "TWIST_APEX_DEG": 11.0,
+  "ATRIAL_SHORT": 0.11,
+  "APPENDAGE_SHORT": 0.17,
+  "ATRIAL_ROOF_U": -45.0,
+  "VESSEL_ATTACH_MM": 15.0,
+  "PULSE_MAIN": 0.05,
+  "PULSE_BRANCH": 0.03,
+  "BLEND_MM": 2.0
+ },
+ "valves": {
+  "mitral": {
+   "flow_direction": [
+    0.522,
+    -0.538,
+    -0.662
+   ],
+   "leaflets": {
+    "Mitral_Anterior_Leaflet": {
+     "sections": 186,
+     "mean_open_deg": 35.2,
+     "max_open_deg": 52.2,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Mitral_Posterior_Leaflet": {
+     "sections": 173,
+     "mean_open_deg": 19.1,
+     "max_open_deg": 23.6,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    }
+   }
+  },
+  "tricuspid": {
+   "flow_direction": [
+    0.736,
+    -0.343,
+    -0.584
+   ],
+   "leaflets": {
+    "Tricuspid_Anterior_Leaflet": {
+     "sections": 132,
+     "mean_open_deg": 35.6,
+     "max_open_deg": 44.0,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Tricuspid_Posterior_Leaflet": {
+     "sections": 88,
+     "mean_open_deg": 40.4,
+     "max_open_deg": 53.0,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Tricuspid_Septal_Leaflet": {
+     "sections": 122,
+     "mean_open_deg": 14.3,
+     "max_open_deg": 51.0,
+     "sections_reduced_for_wall_contact": 93,
+     "opened_vertices_inside_wall_pct": 0.0
+    }
+   }
+  },
+  "aortic": {
+   "flow_direction": [
+    -0.298,
+    -0.26,
+    0.918
+   ],
+   "leaflets": {
+    "Aortic_Valve_Left_Coronary_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 39.6,
+     "max_open_deg": 79.9,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Aortic_Valve_Right_Coronary_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 38.3,
+     "max_open_deg": 79.0,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Aortic_Valve_Non_Coronary_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 38.9,
+     "max_open_deg": 81.5,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    }
+   }
+  },
+  "pulmonary": {
+   "flow_direction": [
+    0.191,
+    0.484,
+    0.854
+   ],
+   "leaflets": {
+    "Pulmonary_Valve_Anterior_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 43.2,
+     "max_open_deg": 81.7,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Pulmonary_Valve_Left_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 44.1,
+     "max_open_deg": 65.3,
+     "sections_reduced_for_wall_contact": 0,
+     "opened_vertices_inside_wall_pct": 0.0
+    },
+    "Pulmonary_Valve_Right_Cusp": {
+     "sections": 117,
+     "mean_open_deg": 42.9,
+     "max_open_deg": 81.2,
+     "sections_reduced_for_wall_contact": 22,
+     "opened_vertices_inside_wall_pct": 0.006
+    }
+   }
+  }
+ },
+ "objects": {
+  "AMS_HRT_Aortic_Valve_Annulus_Crown": {
+   "contract": 12.23,
+   "twist": 2.72,
+   "atrial": 0.47,
+   "pulse": 0.73
+  },
+  "AMS_HRT_Aortic_Valve_Left_Coronary_Cusp": {
+   "contract": 8.58,
+   "twist": 1.5,
+   "atrial": 0.07,
+   "pulse": 0.17,
+   "sl_open": 4.93
+  },
+  "AMS_HRT_Aortic_Valve_Non_Coronary_Cusp": {
+   "contract": 8.59,
+   "twist": 1.26,
+   "atrial": 0.07,
+   "pulse": 0.18,
+   "sl_open": 4.73
+  },
+  "AMS_HRT_Aortic_Valve_Right_Coronary_Cusp": {
+   "contract": 8.6,
+   "twist": 1.52,
+   "atrial": 0.07,
+   "pulse": 0.18,
+   "sl_open": 4.82
+  },
+  "AMS_HRT_Cardiac_Veins_LOD0": {
+   "contract": 13.64,
+   "twist": 3.6,
+   "atrial": 4.21,
+   "pulse": 0.61
+  },
+  "AMS_HRT_Coronary_Arteries_LOD0": {
+   "contract": 13.61,
+   "twist": 3.85,
+   "atrial": 4.45,
+   "pulse": 0.59
+  },
+  "AMS_HRT_Epicardial_Fat_LOD0": {
+   "contract": 13.35,
+   "twist": 3.75,
+   "atrial": 4.46,
+   "pulse": 0.76
+  },
+  "AMS_HRT_Heart_Tissue_LOD0": {
+   "contract": 14.31,
+   "twist": 3.78,
+   "atrial": 4.58,
+   "pulse": 0.8
+  },
+  "AMS_HRT_Mitral_Annulus": {
+   "contract": 12.65,
+   "twist": 1.26,
+   "atrial": 0.07,
+   "pulse": 0.21
+  },
+  "AMS_HRT_Mitral_Anterior_Leaflet": {
+   "contract": 12.41,
+   "twist": 0.98,
+   "atrial": 0.0,
+   "pulse": 0.19,
+   "av_open": 13.19
+  },
+  "AMS_HRT_Mitral_Chordae_Tendineae": {
+   "contract": 12.44,
+   "twist": 1.06,
+   "atrial": 0.01,
+   "pulse": 0.02,
+   "av_open": 12.23
+  },
+  "AMS_HRT_Mitral_Posterior_Leaflet": {
+   "contract": 12.58,
+   "twist": 1.16,
+   "atrial": 0.03,
+   "pulse": 0.01,
+   "av_open": 5.36
+  },
+  "AMS_HRT_Pulmonary_Valve_Annulus_Crown": {
+   "contract": 12.12,
+   "twist": 3.35,
+   "atrial": 0.46,
+   "pulse": 0.53
+  },
+  "AMS_HRT_Pulmonary_Valve_Anterior_Cusp": {
+   "contract": 11.19,
+   "twist": 2.99,
+   "atrial": 0.06,
+   "pulse": 0.02,
+   "sl_open": 4.79
+  },
+  "AMS_HRT_Pulmonary_Valve_Left_Cusp": {
+   "contract": 11.03,
+   "twist": 2.9,
+   "atrial": 0.04,
+   "pulse": 0.02,
+   "sl_open": 4.89
+  },
+  "AMS_HRT_Pulmonary_Valve_Right_Cusp": {
+   "contract": 11.14,
+   "twist": 2.86,
+   "atrial": 0.06,
+   "pulse": 0.02,
+   "sl_open": 3.54
+  },
+  "AMS_HRT_Tricuspid_Annulus": {
+   "contract": 12.92,
+   "twist": 3.36,
+   "atrial": 1.15,
+   "pulse": 0.02
+  },
+  "AMS_HRT_Tricuspid_Anterior_Leaflet": {
+   "contract": 12.91,
+   "twist": 3.28,
+   "atrial": 0.12,
+   "pulse": 0.0,
+   "av_open": 12.97
+  },
+  "AMS_HRT_Tricuspid_Chordae_Tendineae": {
+   "contract": 12.7,
+   "twist": 2.51,
+   "atrial": 0.01,
+   "av_open": 10.88
+  },
+  "AMS_HRT_Tricuspid_Posterior_Leaflet": {
+   "contract": 12.89,
+   "twist": 3.25,
+   "atrial": 0.32,
+   "av_open": 12.08
+  },
+  "AMS_HRT_Tricuspid_Septal_Leaflet": {
+   "contract": 12.38,
+   "twist": 2.19,
+   "atrial": 0.7,
+   "pulse": 0.01,
+   "av_open": 2.19
+  },
+  "AMS_HRT_Aortic_Valve_Left_Coronary_Cusp_Nodule_of_Arantius": {
+   "contract": 7.43,
+   "twist": 1.01,
+   "atrial": 0.0,
+   "pulse": 0.1,
+   "sl_open": 4.3
+  },
+  "AMS_HRT_Aortic_Valve_Right_Coronary_Cusp_Nodule_of_Arantius": {
+   "contract": 7.46,
+   "twist": 1.01,
+   "atrial": 0.0,
+   "pulse": 0.05,
+   "sl_open": 4.17
+  },
+  "AMS_HRT_Aortic_Valve_Non_Coronary_Cusp_Nodule_of_Arantius": {
+   "contract": 7.46,
+   "twist": 1.01,
+   "atrial": 0.0,
+   "pulse": 0.1,
+   "sl_open": 4.09
+  },
+  "AMS_HRT_Pulmonary_Valve_Anterior_Cusp_Nodule_of_Arantius": {
+   "contract": 10.91,
+   "twist": 2.75,
+   "atrial": 0.0,
+   "pulse": 0.03,
+   "sl_open": 4.59
+  },
+  "AMS_HRT_Pulmonary_Valve_Left_Cusp_Nodule_of_Arantius": {
+   "contract": 10.94,
+   "twist": 2.75,
+   "atrial": 0.0,
+   "pulse": 0.02,
+   "sl_open": 4.73
+  },
+  "AMS_HRT_Pulmonary_Valve_Right_Cusp_Nodule_of_Arantius": {
+   "contract": 10.95,
+   "twist": 2.75,
+   "atrial": 0.0,
+   "pulse": 0.04,
+   "sl_open": 3.34
+  }
+ },
+ "semilunar_rigid_residual_mm": {
+  "Aortic_Valve_Annulus_Crown": {
+   "contract": 4.62,
+   "twist": 1.299,
+   "atrial": 0.412,
+   "pulse": 0.728
+  },
+  "Pulmonary_Valve_Annulus_Crown": {
+   "contract": 1.613,
+   "twist": 0.545,
+   "atrial": 0.401,
+   "pulse": 0.532
+  }
+ }
+}
