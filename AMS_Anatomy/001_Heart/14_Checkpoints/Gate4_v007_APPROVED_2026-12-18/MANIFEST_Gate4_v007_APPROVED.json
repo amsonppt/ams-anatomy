@@ -1,0 +1,433 @@
+{
+ "gate": "Gate 4",
+ "version": "v007",
+ "approved_by": "AMS",
+ "approved_at": "2026-12-18T17:59:58Z",
+ "note": "Animated .blend files are over the shared folder's 500 MB limit and do not compress below it; rebuild them with README_Gate4_v007.md. Hashes of the scratch builds are listed for reference. Do not overwrite any file listed here.",
+ "files": {
+  "04_High_Resolution_Master/AMS_Heart_LOD0_Master_v005_uv.blend": {
+   "bytes": 420314824,
+   "sha256": "da78093d332a04d632dc3841c726a812b4f2daa1e33a3a1b7e6fcf62759867a3"
+  },
+  "14_Checkpoints/AMS_Heart_LOD0_v005_uv_Gate3_APPROVED_2026-12-16.blend": {
+   "bytes": 420314824,
+   "sha256": "da78093d332a04d632dc3841c726a812b4f2daa1e33a3a1b7e6fcf62759867a3"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Annulus_Crown.npz": {
+   "bytes": 232262,
+   "sha256": "7761953edc8ff75bcfaf4f3e68c90d40ab4c62eb34d9617aa87450d1232c44db"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Left_Coronary_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "3594770daf66cdc5b30efd577bbbc9b4ad6baa1abafa3bf0b2c2e8637fbb4b0a"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Left_Coronary_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "65537d70b4a5a9464bdb8a29a91ffbd472aaaeb4f06c3df0d0f05cf4b48ad1ea"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Non_Coronary_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "d5706e6687304a86827b7d4d7b123c50bebe4e80fe906ead08a51b28dda29f71"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Non_Coronary_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "ca74b785d73612167debe4ebe08091a407bff21bdd5ae9437c12866334bf8a53"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Right_Coronary_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "75739f69684eb046cd9968bf7f39415bef4d7b9c22b3fc2138263ab8ae648321"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Aortic_Valve_Right_Coronary_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "f353362320a74a3b861d1328b2813065dc94045f116fe2f3b30facfb9560f0ba"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Cardiac_Veins_LOD0.npz": {
+   "bytes": 63527222,
+   "sha256": "ea969a6bb9deff42cdbde4a77cca1d1688caa0b6624df86a2b0a0f3d3bab8121"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Coronary_Arteries_LOD0.npz": {
+   "bytes": 111450902,
+   "sha256": "f097474f243ba72b180a50e91490b06a010b130328f16627ec675e69ff103afe"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Epicardial_Fat_LOD0.npz": {
+   "bytes": 30557894,
+   "sha256": "46e022d3b418f915becefba1cac26f6c712d737fb06e381111fe5e45bee819c8"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Heart_Tissue_LOD0.npz": {
+   "bytes": 137235302,
+   "sha256": "eba00170695d9cbae885a609617e94d336019e9255ec72cc885237cada1e0436"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Mitral_Annulus.npz": {
+   "bytes": 186182,
+   "sha256": "6cf71e8cb51d5996673233f50597dcc93cfd8fcb37e371ccbb9f0e311f91a922"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Mitral_Anterior_Leaflet.npz": {
+   "bytes": 3312884,
+   "sha256": "d908edc983d3160c342e5f34ec492316e1e824f1ff73167b52a07dc347960ca0"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Mitral_Chordae_Tendineae.npz": {
+   "bytes": 1818764,
+   "sha256": "d66d76b759f8d5b8e320531e27466fa1ea9555b44a5271a0ad2a4df6de580dc7"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Mitral_Posterior_Leaflet.npz": {
+   "bytes": 3312884,
+   "sha256": "190837adc7ddb7b4ffb761884106c8ad756e9d6285cf516dee66886751a6d86b"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Annulus_Crown.npz": {
+   "bytes": 232262,
+   "sha256": "6e21f9ebb872df667c1cf5c4879810700551b64548312bc755d96eaa559ce571"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Anterior_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "66c34f296fdfd422d6cb685476927f620b168166f0c5a274e63a863846c0b104"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Anterior_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "364d7fcec43eed652e114ae0dfcb70dd571aeb0e482f2e74cf3bb255942e4d26"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Left_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "22e2dc6922b8afcafc313b85afcc271a379d4b8299ccb9fe09de981d287fee31"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Left_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "3afd9518a7e919277a0c060ede5389264f15390974b9355cb03821bfd0e06e18"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Right_Cusp.npz": {
+   "bytes": 2112884,
+   "sha256": "3b81be9ac80f18ee60bab1e0075bb2cbf1c580621192692113b7a8f09a2bd788"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Pulmonary_Valve_Right_Cusp_Nodule_of_Arantius.npz": {
+   "bytes": 14564,
+   "sha256": "fdd5f583eed9d9daaad6075dc97ff7f5c72a1da6bbb373c1be20966fc463af36"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Tricuspid_Annulus.npz": {
+   "bytes": 186182,
+   "sha256": "10d862d3cf1db6af6561c5e28d791d535dd138fb666cb9f8c9ebc7bbd2f571a7"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Tricuspid_Anterior_Leaflet.npz": {
+   "bytes": 2429684,
+   "sha256": "dec1cec75212682395b3bf4b83d3baf6739b559140d80a62c0b3f55587663835"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Tricuspid_Chordae_Tendineae.npz": {
+   "bytes": 1128522,
+   "sha256": "96ed0656da963d3d2af265ad508e3447c5e939de2379c5e276bb7d2cb37d69ac"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Tricuspid_Posterior_Leaflet.npz": {
+   "bytes": 1943754,
+   "sha256": "60837f79418ec81f792b2e227a336fe69b6ced53855101b0b6b2dec64ca795cf"
+  },
+  "08_Animation/Motion_Fields_v007/AMS_HRT_Tricuspid_Septal_Leaflet.npz": {
+   "bytes": 2429684,
+   "sha256": "312d24a1658a223ac53c0e93d5a4e99b034fa84b02015a6bf15ada027d9e8a00"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0001.png": {
+   "bytes": 428544,
+   "sha256": "5eaa175c2742cd26ec852293fe05098fde823ed3bf8662e30b5c4e4cbe501102"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0002.png": {
+   "bytes": 426089,
+   "sha256": "7c98e0c7ae700fa016302a58c22b89b9188bb26f344bca9f5fda26fa57924d9b"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0003.png": {
+   "bytes": 423616,
+   "sha256": "758dae62d727ad4a7fdcf85b3ba32643ea5b7d3bcc63b2fa0f48cad73eb51aab"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0004.png": {
+   "bytes": 419858,
+   "sha256": "5313094e327c5505359d351050c239c4fc6ed7d50b454b83e8b4916d2bd4fffe"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0005.png": {
+   "bytes": 415659,
+   "sha256": "4aaf12320ded012af4c50ec762258ac816b02ac5f09d73dc4bb228860736a92a"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0006.png": {
+   "bytes": 411252,
+   "sha256": "7b6deb85f6ba0b4f8f0d8031ffbec2df28a353b1c4523e18d689de021473566c"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0007.png": {
+   "bytes": 411374,
+   "sha256": "c26d4c4469a1ef005e39558bd8ab08791a50a7d03579bbeec50cd0387c0fe0a0"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0008.png": {
+   "bytes": 412501,
+   "sha256": "141c55562f11750f9ef317ef675851864b2dbb0c12e223b774fd6da433a7b671"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0009.png": {
+   "bytes": 413959,
+   "sha256": "d0008ba35e195ba5da4ac57d86e621ee29eea1821c1712f2217bf0c8cf2fd23f"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0010.png": {
+   "bytes": 414586,
+   "sha256": "01c0460fa697dea42875c2f7dee1e575439bcf712bcbbd832ca815c2c71543df"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0011.png": {
+   "bytes": 421380,
+   "sha256": "6563f486721899727db7261211c3c2aed4c8f30863ad1e787a1570fca7be02fd"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0012.png": {
+   "bytes": 431653,
+   "sha256": "da8d7ea9e5d6c89894d619e0e59527afc7fdb8f2d24c007996d58d57d3e2279d"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0013.png": {
+   "bytes": 443329,
+   "sha256": "01e6cdbbf400523a93a3ce75570438e4184fa95a886f543f6c38c29708d5d6a3"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0014.png": {
+   "bytes": 456338,
+   "sha256": "03b8f51bd2031e3a374b01f732ebf8b9332aa6d990c03c4115db467101c1dcd0"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0015.png": {
+   "bytes": 468439,
+   "sha256": "cd8f25c393381461343aeae16e63c62725f72e15910ea91be9740b946dbc27bb"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0016.png": {
+   "bytes": 476995,
+   "sha256": "195a85632e6e02f6041a0b406a5c9591ef63db5f2f3c14289a9a79f3118e11ee"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0017.png": {
+   "bytes": 483698,
+   "sha256": "1fdd57007f46b498d517c08f06900137e4d1190595027ad6af75cc545f23bcd9"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0018.png": {
+   "bytes": 490318,
+   "sha256": "0be60e1afefdbaae0a32389fec8473959ed5db469650841bbac6cfa6a2c1d189"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0019.png": {
+   "bytes": 495640,
+   "sha256": "1e1b2008cc35255590d5c5e015eeb5c69a79526f5bea612a7cc81debed43cd2e"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0020.png": {
+   "bytes": 500843,
+   "sha256": "0cb4e5442f245d333f4bab0de1673330ba2df98f06138f574dd47f3000c6c6cc"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0021.png": {
+   "bytes": 505424,
+   "sha256": "e02426c854f647ad37923015ab7b37d3609aad9c856786d7a55f8eb709cc97d1"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0022.png": {
+   "bytes": 508295,
+   "sha256": "015da92e972c5814814bd03ce52130154b4aae3d6ce0068c4af1bd702367af36"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0023.png": {
+   "bytes": 512936,
+   "sha256": "6fd3bde74606fbabbbcf70dc5e5d836bfb1aa133a213cbfe5cec5de81db84411"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0024.png": {
+   "bytes": 515455,
+   "sha256": "86194cbfe4d6f0a63ca64c0518d7b91db50826767ecd3e958ce7268cd8fb9e2c"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0025.png": {
+   "bytes": 516031,
+   "sha256": "17da1cd67f8fd2a8d8aae5fff8e101247a219da1e07b170d477abdee20c4a17c"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0026.png": {
+   "bytes": 517003,
+   "sha256": "5e67ea08d9a3101156f20e54096c111af963369861a17b74191428acf4d8e26b"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0027.png": {
+   "bytes": 516400,
+   "sha256": "27e6c740a2d645d9a56b7f910bdb0482b3ee29be212aa4271266369644057f66"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0028.png": {
+   "bytes": 516087,
+   "sha256": "0db53297efb454b1112942f0cbdd9c98296f806447e8832a16d53b34515d860c"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0029.png": {
+   "bytes": 515220,
+   "sha256": "b4e05742c32b068068b1c87e3cedac03d40ccb7b368859028c0f122fcb4f48c2"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0030.png": {
+   "bytes": 515544,
+   "sha256": "0644c5f89d616abb92231a30aafd0d54aaf10e0ead507d90a5257f140749bf9f"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0031.png": {
+   "bytes": 512944,
+   "sha256": "8e45d03c319c3e1c3c24c4d4e47ff871dc8d757a6c282c9e405c7217032f9a0f"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0032.png": {
+   "bytes": 505418,
+   "sha256": "dc05b707955d031ec8316d23f4b78edfa6e8dd1da42cd40b9b05871f4f3357ca"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0033.png": {
+   "bytes": 493930,
+   "sha256": "3aafc09cbe65f6a91ef389c2e40fa5b2b3dd3141b79029deaad1b9a9694383d9"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0034.png": {
+   "bytes": 479758,
+   "sha256": "965e728a49d13c517f1f38f1f3e8fe0c537837c2f2dca50156020cf24db2a140"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0035.png": {
+   "bytes": 465672,
+   "sha256": "b2acbda8c698257c8c9e074bd4ef5f3e1b756ec932b62acd14bfe448fc886663"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0036.png": {
+   "bytes": 452565,
+   "sha256": "e4cd0c4418aa2e4e03e5f0d5eb528ddd4542c189069355c9bd7f4692e63164bc"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0037.png": {
+   "bytes": 442773,
+   "sha256": "0d5a70a5ab00fd71a244bd964cb8a58d3cf63e64ab744ec2e696410a7f26cd5a"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0038.png": {
+   "bytes": 437768,
+   "sha256": "949ab75431dc3df9be687efa9788b5752f813f35c3478b08e7b511adb73fe5fb"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0039.png": {
+   "bytes": 434005,
+   "sha256": "7fc30389cde9fe0b2644526aa647b6d88933825e7aa3dd9127030b203c4fbcc7"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0040.png": {
+   "bytes": 431287,
+   "sha256": "efe7da5510bca116082972a50dffbf7e1321edac5d0f34366e2a5dfa504393e7"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0041.png": {
+   "bytes": 431111,
+   "sha256": "0afed454a8b5bc62e5db69b0e32d027ce1340f035787bfd19d084ccfd1835ed1"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0042.png": {
+   "bytes": 430344,
+   "sha256": "09042e3282e826d5d439e6617d6df7f6c17ba1af0b9a9873629cd16271ee7a85"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0043.png": {
+   "bytes": 430372,
+   "sha256": "31922bcf6b780d1ad480768b0b18c418173831e8864112707250857693fd0a62"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0044.png": {
+   "bytes": 430549,
+   "sha256": "fddb3829face26a961871a936e6e68b7508048c3aff596f1c38b5465b492ec49"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0045.png": {
+   "bytes": 430283,
+   "sha256": "006be176adfbf7360cf63b1c0e3e1f04598f919efb90174c68c46459acd15929"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0046.png": {
+   "bytes": 430141,
+   "sha256": "fdc0b41a65f532736a0de5a9959eecafc64779ad9928aa0de1244419e7120cbc"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0047.png": {
+   "bytes": 430127,
+   "sha256": "bc35a933aa85e6ff934fdf879edc9cb3cbd591335d87be13db23086fdc298a1c"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_0048.png": {
+   "bytes": 429398,
+   "sha256": "8c87e30ce958813e4d2547c3a2132a3c3160468d9f649a69af14409892c95272"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/SEC_Four_Chamber_v007_rest.png": {
+   "bytes": 341656,
+   "sha256": "9b5e6207f300c45a0ceb4fe840245d918acd802cfd98d71b1ee92d489f9ca98a"
+  },
+  "06_Textures/Section_Cut_Surfaces/Four_Chamber_v007_Beat/warp_report.json": {
+   "bytes": 5288,
+   "sha256": "38194dc89fc88accc032a28cffb5c4751a2776dab9012773acd76141991b7686"
+  },
+  "13_Source_Code/ams_heart_anim_fields_v007.py": {
+   "bytes": 8566,
+   "sha256": "14cf64990b9cf8e7862ca28142f9017f443c447b40bdd5d603a4f80fb48be681"
+  },
+  "13_Source_Code/ams_heart_render_section_anim_v007.py": {
+   "bytes": 2354,
+   "sha256": "f9148c2f4ab24616047fbf061e2e73eaf3ab15ef1d15835c73029f3233adfd73"
+  },
+  "13_Source_Code/ams_heart_section_setup_v007.py": {
+   "bytes": 4201,
+   "sha256": "04b3701015999bd1f181242ed4049b7b0e68a66d3be831968f02b6d49da08068"
+  },
+  "13_Source_Code/ams_heart_section_textures_v007.py": {
+   "bytes": 6325,
+   "sha256": "f98cd71e73c984c311975e15dc7303f1b4e944ad6b7a0e39eaa9432e91fb7ddb"
+  },
+  "13_Source_Code/ams_heart_section_warp_v007.py": {
+   "bytes": 5839,
+   "sha256": "2173ad103f307c8b3c4deffc7c3aadbd5abe451dac7247dfbd25657ea8ffe6e5"
+  },
+  "13_Source_Code/ams_heart_trim_vessels_v007.py": {
+   "bytes": 6785,
+   "sha256": "8ee7d2ed4148e3c43ccba4dc1bcc0c241dfe273c158dc0fef3c49c45a754322c"
+  },
+  "13_Source_Code/ams_heart_v007_materials.py": {
+   "bytes": 3337,
+   "sha256": "1a250f2a6db423e93fe9b37270736983627a3ec8dae60f0b108d1d1a71fcf0b7"
+  },
+  "13_Source_Code/ams_heart_anim_build_v006.py": {
+   "bytes": 4955,
+   "sha256": "874a2e0e1a9b294d36d86d5eb01695dafb65af4b09bff6d489b73181383daa05"
+  },
+  "13_Source_Code/ams_heart_anim_cache_v006.py": {
+   "bytes": 1534,
+   "sha256": "5bfe253a859aeebcb2dba70af567a1ea36a57d2ddc11a57d87b21019c198cf83"
+  },
+  "13_Source_Code/ams_heart_anim_fields_v006.py": {
+   "bytes": 6644,
+   "sha256": "b619d86df4c3be9323e29adef9102b04a5ad2d0925857aa4873bcde3f4cbfea8"
+  },
+  "13_Source_Code/ams_heart_anim_validate_v006.py": {
+   "bytes": 4936,
+   "sha256": "da6b29de1ed75c01d974f6eeeb99adbfc6556d080ba94838bc715fd90c48a8d8"
+  },
+  "13_Source_Code/ams_heart_encode_v006.py": {
+   "bytes": 2913,
+   "sha256": "d35a7a9785ec7bc8fc646b5a0ae32ff5b2cc66b69ec05c8c1d458dfc3571c97d"
+  },
+  "13_Source_Code/ams_heart_render_anim_v006.py": {
+   "bytes": 7731,
+   "sha256": "50209cbf356d2de7a35606ccc93ec9e3ff4d2b8541ff67a66c38098d288fcba9"
+  },
+  "13_Source_Code/ams_heart_render_section_anim_v006.py": {
+   "bytes": 2056,
+   "sha256": "bb39d747a726ed27181d49bbaf9090a4879b27332547f74398ccc1675a3613cc"
+  },
+  "13_Source_Code/ams_heart_motion.py": {
+   "bytes": 16798,
+   "sha256": "9363af144435226ce26623ad247115854a78ae6641af0cc2f87ec7fda7c25276"
+  },
+  "10_Final_Renders/Gate4_v007/AMS_Heart_Beating_NormalSinusRhythm_75BPM_v007.mp4": {
+   "bytes": 9184819,
+   "sha256": "751f78c381bfc3b297c4aa3feaff7ce17cf54ce5dd87fa12b502a7722d164730"
+  },
+  "10_Final_Renders/Gate4_v007/AMS_Heart_Beating_Section_FourChamber_v007.mp4": {
+   "bytes": 7220038,
+   "sha256": "48534a325218d596cac92b6d5287ffd3c603669f4d5cac05a67adf7fca6da2b9"
+  },
+  "10_Final_Renders/Gate4_v007/AMS_Heart_Cardiac_Cycle_SlowMotion_3x_v007.mp4": {
+   "bytes": 5845479,
+   "sha256": "300ecd31f5c2fd8f56478eb6929bb15736bd1bdded01bacb182ddfe19e3e3e8c"
+  },
+  "10_Final_Renders/Gate4_v007/AMS_Heart_Gate4_Volume_Curves_v007.png": {
+   "bytes": 304078,
+   "sha256": "b707829e6147b057caf63e3692c6350e18a5c88339772b626254f77f11958379"
+  },
+  "10_Final_Renders/Gate4_v007/AMS_Heart_Gate4_YouTube_Descriptions_v007.md": {
+   "bytes": 6048,
+   "sha256": "2b961063ed5841d093b77b950586780979910dc2dbd27296e909fc01e47008f5"
+  },
+  "10_Final_Renders/Gate4_v007/Compare_Section_Frame25_v006_vs_v007.png": {
+   "bytes": 2106868,
+   "sha256": "f8621780e54e4df48920afe3484d40026638b3d2b1e9d49e1053ae936aa5ce01"
+  },
+  "10_Final_Renders/Gate4_v007/Still_EndDiastole_Anterior_v007.png": {
+   "bytes": 1975805,
+   "sha256": "a70004a5b1b70a0caeb18facb7931e81f3fc2e6998eb75a84850830520872676"
+  },
+  "10_Final_Renders/Gate4_v007/Still_EndSystole_Anterior_v007.png": {
+   "bytes": 1981180,
+   "sha256": "e9be97e30e3afa9a97c2d4b962da8f2a8109f4ed83b1eab9b443f5c1ea6293f8"
+  },
+  "10_Final_Renders/Gate4_v007/Still_Section_EndDiastole_v007.png": {
+   "bytes": 1508424,
+   "sha256": "b2fc0759117881cd48cc6e43e053db9dc622734291365f55499cdbe92ccd35dd"
+  },
+  "10_Final_Renders/Gate4_v007/Still_Section_EndSystole_v007.png": {
+   "bytes": 1505644,
+   "sha256": "f6cf99df6ee1f3772a86a2d2f05b4a1d4f260a1834f6ee7c56a439e31c94287c"
+  },
+  "/home/user/work/v007/AMS_Heart_Animated_v007.blend": {
+   "bytes": 891794052,
+   "sha256": "abbcac914cfd721f715b02df34c96d01f8b98a81d50e42c78ceefb6bf42cfaaf"
+  },
+  "/home/user/work/v007/AMS_Heart_Animated_v007_Section_b.blend": {
+   "bytes": 1792597603,
+   "sha256": "c22cabc1478a35b7b922cdaed9d5070b2b1b3ffa3920b5c9d787a035318c0afa"
+  }
+ }
+}

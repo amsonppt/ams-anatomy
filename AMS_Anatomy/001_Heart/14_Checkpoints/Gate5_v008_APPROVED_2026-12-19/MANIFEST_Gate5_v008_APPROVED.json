@@ -1,0 +1,179 @@
+{
+ "gate": 5,
+ "approved_by_user_at": "2026-12-19T04:04:54Z",
+ "note": "Gate 5 approved: blood flow, ECG sync and final exports. Files listed here must not be overwritten; make new versions instead.",
+ "files": {
+  "11_Exports/Final_v008/AMS_Heart_Animated.glb": {
+   "bytes": 28875608,
+   "md5": "f4d17de2060dd7fed6338a0d20dea875"
+  },
+  "11_Exports/Final_v008/AMS_Heart_HighResolution.glb": {
+   "bytes": 465365628,
+   "md5": "6e1e2ff7b7729fcada0fa4b130386b3a"
+  },
+  "11_Exports/Final_v008/AMS_Heart_LOD0_Master.blend": {
+   "bytes": 481827468,
+   "md5": "d5c3aa84e5d770a1ef1e3eb1deeb1832"
+  },
+  "11_Exports/Final_v008/AMS_Heart_LOD1_Interactive.blend": {
+   "bytes": 70320176,
+   "md5": "cfdc82b6ce453246e250cf80342192e1"
+  },
+  "11_Exports/Final_v008/AMS_Heart_LOD2_Optimized.blend": {
+   "bytes": 14578440,
+   "md5": "73d3f8806a2633e992ada197106b83ea"
+  },
+  "11_Exports/Final_v008/AMS_Heart_Optimized.glb": {
+   "bytes": 19349916,
+   "md5": "a993cd03af991dda5f1c9500391a78ae"
+  },
+  "11_Exports/Final_v008/README.md": {
+   "bytes": 2996,
+   "md5": "b1669336a3a33f43024537fa74ed4068"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_BloodFlow_FourChamber_RealTime_v008.mp4": {
+   "bytes": 21340681,
+   "md5": "f8963855cdf247e0265a5a0565495126"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_BloodFlow_FourChamber_RealTime_v008_still.png": {
+   "bytes": 1640900,
+   "md5": "749a4196bab08a19a5b44d05004ed406"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_BloodFlow_FourChamber_SlowMotion_3x_v008.mp4": {
+   "bytes": 16900756,
+   "md5": "866ce43dd8e63c7ac9f01ee6060132d8"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_BloodFlow_FourChamber_SlowMotion_3x_v008_still.png": {
+   "bytes": 1641948,
+   "md5": "7c0bfac16ac92d08e4bc4e84298c887a"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_Conduction_System_RealTime_v008.mp4": {
+   "bytes": 11171123,
+   "md5": "2cfd55e7991b59e9f4485e65a3be92f1"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_Conduction_System_RealTime_v008_still.png": {
+   "bytes": 1443381,
+   "md5": "b42b26aa9438b7c48eecf8e9671e128b"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_Conduction_System_SlowMotion_3x_v008.mp4": {
+   "bytes": 7778533,
+   "md5": "fdf268ad73fef964a6dd88dd493db9c7"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_Conduction_System_SlowMotion_3x_v008_still.png": {
+   "bytes": 1443867,
+   "md5": "090f67ba475048f68e592cf3b9c97e20"
+  },
+  "10_Final_Renders/Gate5_v008/AMS_Heart_Gate5_YouTube_Descriptions_v008.md": {
+   "bytes": 7364,
+   "md5": "649cb602c5a8f44417948a6eda3f04a9"
+  },
+  "12_Validation/AMS_Heart_Anatomical_Registry.csv": {
+   "bytes": 107473,
+   "md5": "0751a5493cfb35c71d1a28db9b6b6bd0"
+  },
+  "12_Validation/AMS_Heart_Anatomical_Registry_Gate1.csv": {
+   "bytes": 15319,
+   "md5": "260aacf7cb8d31f8ff76ae996ad83bce"
+  },
+  "12_Validation/AMS_Heart_Anatomical_Registry_Gate2.csv": {
+   "bytes": 65806,
+   "md5": "1f7f1f5a75e63cbd2782d27b4ed56470"
+  },
+  "12_Validation/AMS_Heart_Anatomical_Registry_Gate3.csv": {
+   "bytes": 74553,
+   "md5": "9ceba876f13a14d44c91d4fbfe649682"
+  },
+  "12_Validation/AMS_Heart_Evidence_Registry.csv": {
+   "bytes": 11435,
+   "md5": "a421959c601395a55869f8a4d4c09c21"
+  },
+  "12_Validation/AMS_Heart_Gate1_checks.json": {
+   "bytes": 2666,
+   "md5": "f78f13055ba4fa22b028c35b0b076c70"
+  },
+  "12_Validation/AMS_Heart_Gate1_checks_v002.json": {
+   "bytes": 2666,
+   "md5": "32f7ae7fbe9cb2ccd4c7c753890fcad5"
+  },
+  "12_Validation/AMS_Heart_Gate2_measurements.json": {
+   "bytes": 1482,
+   "md5": "41dfd937b198fe99c25fb7d96f36c12c"
+  },
+  "12_Validation/AMS_Heart_Gate4_Volume_Curves.png": {
+   "bytes": 304078,
+   "md5": "c9d1a53c77f73ac29afbf902f4d6dba7"
+  },
+  "12_Validation/AMS_Heart_Gate5_Export_Verify_Heavy.txt": {
+   "bytes": 799,
+   "md5": "f32ffaf31261999e925eb0cc14f74d8e"
+  },
+  "12_Validation/AMS_Heart_Gate5_Export_Verify_Light.json": {
+   "bytes": 1541,
+   "md5": "0b1d93a66a892fa1e5f6e83c123af446"
+  },
+  "12_Validation/AMS_Heart_Gate5_GLB_Render_Check.png": {
+   "bytes": 481332,
+   "md5": "f67621b39a8eb77cd707a51c3bc950b3"
+  },
+  "12_Validation/AMS_Heart_Gate5_LOD1_LOD2_Render_Check.png": {
+   "bytes": 199878,
+   "md5": "2c08531948dedb0bc10869989b56c679"
+  },
+  "12_Validation/AMS_Heart_Physiological_Parameters.json": {
+   "bytes": 11236,
+   "md5": "2d20bf0b038d3d4a090c1c4f6f6a4610"
+  },
+  "12_Validation/AMS_Heart_Physiological_Parameters_Gate4.json": {
+   "bytes": 5623,
+   "md5": "bfd0bd9d0eed7c5d4c77b8849d74746c"
+  },
+  "12_Validation/AMS_Heart_Validation_Report.md": {
+   "bytes": 9165,
+   "md5": "127e664d6f5afb387ccb13454d6f5b7f"
+  },
+  "12_Validation/AMS_Heart_Validation_Report_Gate1.md": {
+   "bytes": 4498,
+   "md5": "d0c239c6db3de7519524bb050c584424"
+  },
+  "12_Validation/AMS_Heart_Validation_Report_Gate2.md": {
+   "bytes": 9658,
+   "md5": "1e4ef704632a07bb0128bbf5519dce1f"
+  },
+  "12_Validation/AMS_Heart_Validation_Report_Gate3.md": {
+   "bytes": 7129,
+   "md5": "ea37ba6a533f0b1dedbbbe6e901e8a29"
+  },
+  "12_Validation/AMS_Heart_Validation_Report_Gate4.md": {
+   "bytes": 6702,
+   "md5": "69642d8ac6d576a63bffdbc15712886d"
+  },
+  "12_Validation/AMS_Heart_Validation_Report_Gate4_v007.md": {
+   "bytes": 5924,
+   "md5": "a9b722bd463e42c5540ce7ae449902dc"
+  },
+  "12_Validation/AMS_Heart_v005_measurements.json": {
+   "bytes": 1325,
+   "md5": "f4b091e1f654f1a16275c8432bca8d05"
+  },
+  "08_Animation/Physiology_v008/AMS_Heart_Wiggers_Timeline_v008.png": {
+   "bytes": 331194,
+   "md5": "4974e4c285f876414b483a1c760546e1"
+  },
+  "08_Animation/Physiology_v008/consistency_checks.json": {
+   "bytes": 1185,
+   "md5": "2e221f866962847c690dc09caa8ec4c0"
+  },
+  "08_Animation/Physiology_v008/heart_sounds_one_cycle.wav": {
+   "bytes": 76370,
+   "md5": "10eee48aa1a5253f547567cf93ad2762"
+  },
+  "08_Animation/Physiology_v008/timeline_1ms.json": {
+   "bytes": 136440,
+   "md5": "5737171e2a4bd1af8eccde44b76ebab5"
+  },
+  "08_Animation/Physiology_v008/timeline_frames.json": {
+   "bytes": 9977,
+   "md5": "959e765d24594fd9b24b85eefe6e5449"
+  }
+ }
+}

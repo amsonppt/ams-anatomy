@@ -1,0 +1,1651 @@
+{
+ "frames": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "phase_ms": [
+  0.0,
+  16.66666603088379,
+  33.33333206176758,
+  50.0,
+  66.66666412353516,
+  83.33333587646484,
+  100.0,
+  116.66666412353516,
+  133.3333282470703,
+  150.0,
+  166.6666717529297,
+  183.3333282470703,
+  200.0,
+  216.6666717529297,
+  233.3333282470703,
+  250.0,
+  266.6666564941406,
+  283.3333435058594,
+  300.0,
+  316.6666564941406,
+  333.3333435058594,
+  350.0,
+  366.6666564941406,
+  383.3333435058594,
+  400.0,
+  416.6666564941406,
+  433.3333435058594,
+  450.0,
+  466.6666564941406,
+  483.3333435058594,
+  500.0,
+  516.6666870117188,
+  533.3333129882812,
+  550.0,
+  566.6666870117188,
+  583.3333129882812,
+  600.0,
+  616.6666870117188,
+  633.3333129882812,
+  650.0,
+  666.6666870117188,
+  683.3333129882812,
+  700.0,
+  716.6666870117188,
+  733.3333129882812,
+  750.0,
+  766.6666870117188,
+  783.3333129882812
+ ],
+ "chamber_volume_ml": {
+  "LV": [
+   58.69590662729644,
+   59.47029484770835,
+   60.676728938900204,
+   62.542663343559674,
+   65.10687296091314,
+   67.50637470268926,
+   68.55157225661459,
+   68.19162023425149,
+   67.87563091922414,
+   66.9245167973622,
+   63.15645245866273,
+   57.40494419932911,
+   51.61453507023948,
+   47.01394773362489,
+   43.49686806223316,
+   40.74238807960034,
+   38.49750487837583,
+   36.56732100801575,
+   34.89203346086274,
+   33.46458977495452,
+   32.27784075648497,
+   31.32592798842664,
+   30.596623163710227,
+   30.07443916332183,
+   29.747277463205194,
+   29.609384465549123,
+   29.657829916425683,
+   29.7807191401517,
+   29.852417816989693,
+   29.93534049400099,
+   30.343928984303275,
+   31.894536969811856,
+   34.89187605223129,
+   38.879357490408644,
+   43.24580075639355,
+   47.42389725822879,
+   51.06383042131145,
+   53.80491590576742,
+   55.51007176112281,
+   56.55140614920572,
+   57.088905153312446,
+   57.28849149054827,
+   57.324036651817316,
+   57.34738151763476,
+   57.412659909989834,
+   57.549639987080276,
+   57.788449965935826,
+   58.15989677488725
+  ],
+  "RV": [
+   69.9189249919007,
+   70.68920685031344,
+   71.90057348818517,
+   73.74001711908718,
+   76.22212777885171,
+   78.50892896211509,
+   79.4458448344648,
+   79.03791166775183,
+   78.70200549966466,
+   77.7865061777467,
+   74.19315936031198,
+   68.64604509985283,
+   62.96610508982636,
+   58.3707013226723,
+   54.80281939824824,
+   51.973034556239924,
+   49.64105334081574,
+   47.615476319656594,
+   45.83954571019554,
+   44.3114143544546,
+   43.03009485099273,
+   41.99519130625322,
+   41.198561521815954,
+   40.62740729568154,
+   40.27149733122058,
+   40.12409499404668,
+   40.17442239009234,
+   40.316270512080564,
+   40.40559659722317,
+   40.50689536383311,
+   40.964905711732236,
+   42.66603045318384,
+   45.896593759128365,
+   50.10139070446247,
+   54.60171896282133,
+   58.825551731519546,
+   62.45021421264719,
+   65.15000017457776,
+   66.81810071746524,
+   67.83305910595328,
+   68.35661672141097,
+   68.55197198766588,
+   68.58812945694642,
+   68.61220093418878,
+   68.67660533517493,
+   68.81013404287185,
+   69.04184736106555,
+   69.40131115595133
+  ],
+  "RA": [
+   51.533717518885744,
+   50.51381783753587,
+   48.422363008133246,
+   46.30674402665775,
+   44.756445942980484,
+   44.194711677318175,
+   45.75364715443275,
+   48.02930464575524,
+   49.41323582954036,
+   50.28383186462776,
+   51.391812933791556,
+   52.763433667283266,
+   54.142825128180874,
+   55.320659045068,
+   56.29536933557557,
+   57.11694574123063,
+   57.83570991492815,
+   58.50093420631347,
+   59.13753509020446,
+   59.755159259837804,
+   60.34355749983299,
+   60.88653300817993,
+   61.36950690077389,
+   61.77918209371948,
+   62.101995708895224,
+   62.3226006460533,
+   62.420630394806416,
+   62.419473236658874,
+   62.387845889067414,
+   62.31703668153392,
+   62.077456524361764,
+   60.88463144824306,
+   58.70630102290539,
+   56.47493888248212,
+   54.908635384074685,
+   53.77061505144928,
+   52.919930882495045,
+   52.35342758567223,
+   52.03711072239117,
+   51.865192809434085,
+   51.78082680190764,
+   51.75058071652936,
+   51.74628976982898,
+   51.74368135512198,
+   51.73416925543204,
+   51.71308889022994,
+   51.675771795230254,
+   51.61754320775108
+  ],
+  "LA": [
+   51.242670048099825,
+   50.13672694844144,
+   47.87236020958556,
+   45.59181731582098,
+   43.93016933205768,
+   43.33438189780959,
+   45.01801848033659,
+   47.47865060841802,
+   48.98041984115582,
+   49.9240742428757,
+   51.11768064061173,
+   52.59759186041951,
+   54.09246156176615,
+   55.37578477062428,
+   56.439659873113634,
+   57.33555169979044,
+   58.118581485629434,
+   58.84265987912424,
+   59.53580606982615,
+   60.20894067718668,
+   60.85029370890212,
+   61.44178160162044,
+   61.967056287126034,
+   62.41116527295081,
+   62.75889708886452,
+   62.99511610258398,
+   63.10435229748232,
+   63.09766160377878,
+   63.053992566205956,
+   62.96751354255676,
+   62.69732041013656,
+   61.38829963149114,
+   59.00930161776276,
+   56.5806078873438,
+   54.883076009289326,
+   53.65465505467437,
+   52.739170258081366,
+   52.13068672420266,
+   51.790773851659395,
+   51.60557781057547,
+   51.51374974066116,
+   51.479597622886594,
+   51.47325651327281,
+   51.469005697135756,
+   51.4577192009008,
+   51.434420296470385,
+   51.39413154157899,
+   51.33187478410364
+  ],
+  "AO": [
+   75.25024569047562,
+   75.12600191788476,
+   74.95961049775728,
+   74.72402810575225,
+   74.41569880744072,
+   74.12504840706471,
+   73.96546510913146,
+   73.93751573264628,
+   73.90916039058892,
+   73.971467124042,
+   74.78117805411932,
+   76.4824336258308,
+   78.56702565161746,
+   80.53938257451497,
+   82.03336893782097,
+   83.02229506408437,
+   83.67137443997152,
+   84.09506228914557,
+   84.39243097051501,
+   84.60747587119639,
+   84.71796352618084,
+   84.7170527138979,
+   84.59980524524893,
+   84.36282564511492,
+   84.00304345211782,
+   83.65087917643838,
+   83.92092505258113,
+   83.99104107544885,
+   83.87343764389219,
+   83.66195674686098,
+   83.31372207453049,
+   82.69767668768263,
+   81.80419960112162,
+   80.76879984084246,
+   79.72402951048626,
+   78.76505873075945,
+   77.93983920650754,
+   77.28937647844671,
+   76.81484337224383,
+   76.45955191367459,
+   76.19820992755841,
+   76.00679290082877,
+   75.86143669423969,
+   75.74132076775699,
+   75.63710617792971,
+   75.54233140746771,
+   75.45055208443078,
+   75.35533293664042
+  ],
+  "PA": [
+   45.58711331551121,
+   45.512633923381685,
+   45.41586919630271,
+   45.27654866771382,
+   45.0900666610401,
+   44.910473720466776,
+   44.803794916182916,
+   44.76585172828339,
+   44.71685154995991,
+   44.72088920415609,
+   45.21857751624877,
+   46.31619624205313,
+   47.67900088988725,
+   48.975267493808865,
+   49.949990909037645,
+   50.58096044060625,
+   50.98013641764754,
+   51.225036228765696,
+   51.384517210198865,
+   51.49000623365432,
+   51.52694903602481,
+   51.49153443596687,
+   51.38119676670731,
+   51.19438210547775,
+   50.929766727877634,
+   50.67869523288286,
+   50.88072336332267,
+   50.97634063409256,
+   50.948653228865055,
+   50.85078389489868,
+   50.6594104196251,
+   50.29727213310611,
+   49.75821115043252,
+   49.124343202540466,
+   48.47600991660864,
+   47.874038460593226,
+   47.35113315386725,
+   46.93489196604476,
+   46.627134349748665,
+   46.39371169644444,
+   46.2199025798712,
+   46.090915843332674,
+   45.991890159769035,
+   45.909886593205506,
+   45.83907910500741,
+   45.77542413972534,
+   45.71489149223022,
+   45.653459248999496
+  ]
+ },
+ "ejection": {
+  "LV": {
+   "max_ml": 68.6,
+   "min_ml": 29.6,
+   "stroke_ml": 38.9,
+   "ejection_fraction_pct": 56.8,
+   "frame_of_max": 7,
+   "frame_of_min": 26
+  },
+  "RV": {
+   "max_ml": 79.4,
+   "min_ml": 40.1,
+   "stroke_ml": 39.3,
+   "ejection_fraction_pct": 49.5,
+   "frame_of_max": 7,
+   "frame_of_min": 26
+  },
+  "LA": {
+   "max_ml": 63.1,
+   "min_ml": 43.3,
+   "stroke_ml": 19.8,
+   "ejection_fraction_pct": 31.3,
+   "frame_of_max": 27,
+   "frame_of_min": 6
+  },
+  "RA": {
+   "max_ml": 62.4,
+   "min_ml": 44.2,
+   "stroke_ml": 18.2,
+   "ejection_fraction_pct": 29.2,
+   "frame_of_max": 27,
+   "frame_of_min": 6
+  }
+ },
+ "lv_stroke_volume_scaled_to_EDV_120ml": 68.2,
+ "mesh_checks_by_frame": {
+  "AMS_HRT_Aortic_Valve_Annulus_Crown": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.935,
+    "edge_ratio_p999": 1.048
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.673,
+    "edge_ratio_p999": 1.242
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.422,
+    "edge_ratio_p999": 1.56
+   },
+   "26": {
+    "flipped_triangles": 8,
+    "flipped_pct": 0.0831,
+    "edge_ratio_p01": 0.425,
+    "edge_ratio_p999": 1.751
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.433,
+    "edge_ratio_p999": 1.689
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.481,
+    "edge_ratio_p999": 1.483
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.772,
+    "edge_ratio_p999": 1.167
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Left_Coronary_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 64,
+    "flipped_pct": 0.0909,
+    "edge_ratio_p01": 0.436,
+    "edge_ratio_p999": 2.647
+   },
+   "19": {
+    "flipped_triangles": 51,
+    "flipped_pct": 0.0725,
+    "edge_ratio_p01": 0.449,
+    "edge_ratio_p999": 2.568
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.961,
+    "edge_ratio_p999": 1.057
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Left_Coronary_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Non_Coronary_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 80,
+    "flipped_pct": 0.1137,
+    "edge_ratio_p01": 0.45,
+    "edge_ratio_p999": 2.132
+   },
+   "19": {
+    "flipped_triangles": 60,
+    "flipped_pct": 0.0852,
+    "edge_ratio_p01": 0.461,
+    "edge_ratio_p999": 2.076
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.96,
+    "edge_ratio_p999": 1.038
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Non_Coronary_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Right_Coronary_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 73,
+    "flipped_pct": 0.1037,
+    "edge_ratio_p01": 0.439,
+    "edge_ratio_p999": 2.16
+   },
+   "19": {
+    "flipped_triangles": 58,
+    "flipped_pct": 0.0824,
+    "edge_ratio_p01": 0.447,
+    "edge_ratio_p999": 2.096
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.959,
+    "edge_ratio_p999": 1.04
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Aortic_Valve_Right_Coronary_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Cardiac_Veins_LOD0": {
+   "5": {
+    "flipped_triangles": 1076,
+    "flipped_pct": 0.0407,
+    "edge_ratio_p01": 0.656,
+    "edge_ratio_p999": 1.76
+   },
+   "13": {
+    "flipped_triangles": 1268,
+    "flipped_pct": 0.0479,
+    "edge_ratio_p01": 0.815,
+    "edge_ratio_p999": 1.483
+   },
+   "19": {
+    "flipped_triangles": 1994,
+    "flipped_pct": 0.0753,
+    "edge_ratio_p01": 0.63,
+    "edge_ratio_p999": 2.264
+   },
+   "26": {
+    "flipped_triangles": 2548,
+    "flipped_pct": 0.0963,
+    "edge_ratio_p01": 0.565,
+    "edge_ratio_p999": 2.711
+   },
+   "31": {
+    "flipped_triangles": 2493,
+    "flipped_pct": 0.0942,
+    "edge_ratio_p01": 0.576,
+    "edge_ratio_p999": 2.611
+   },
+   "34": {
+    "flipped_triangles": 1481,
+    "flipped_pct": 0.056,
+    "edge_ratio_p01": 0.685,
+    "edge_ratio_p999": 1.928
+   },
+   "40": {
+    "flipped_triangles": 105,
+    "flipped_pct": 0.004,
+    "edge_ratio_p01": 0.875,
+    "edge_ratio_p999": 1.253
+   }
+  },
+  "AMS_HRT_Coronary_Arteries_LOD0": {
+   "5": {
+    "flipped_triangles": 621,
+    "flipped_pct": 0.0134,
+    "edge_ratio_p01": 0.538,
+    "edge_ratio_p999": 1.453
+   },
+   "13": {
+    "flipped_triangles": 876,
+    "flipped_pct": 0.0189,
+    "edge_ratio_p01": 0.832,
+    "edge_ratio_p999": 1.45
+   },
+   "19": {
+    "flipped_triangles": 2854,
+    "flipped_pct": 0.0615,
+    "edge_ratio_p01": 0.678,
+    "edge_ratio_p999": 2.203
+   },
+   "26": {
+    "flipped_triangles": 3745,
+    "flipped_pct": 0.0806,
+    "edge_ratio_p01": 0.624,
+    "edge_ratio_p999": 2.592
+   },
+   "31": {
+    "flipped_triangles": 3472,
+    "flipped_pct": 0.0748,
+    "edge_ratio_p01": 0.633,
+    "edge_ratio_p999": 2.507
+   },
+   "34": {
+    "flipped_triangles": 1640,
+    "flipped_pct": 0.0353,
+    "edge_ratio_p01": 0.72,
+    "edge_ratio_p999": 1.918
+   },
+   "40": {
+    "flipped_triangles": 219,
+    "flipped_pct": 0.0047,
+    "edge_ratio_p01": 0.883,
+    "edge_ratio_p999": 1.273
+   }
+  },
+  "AMS_HRT_Epicardial_Fat_LOD0": {
+   "5": {
+    "flipped_triangles": 1022,
+    "flipped_pct": 0.0803,
+    "edge_ratio_p01": 0.553,
+    "edge_ratio_p999": 1.793
+   },
+   "13": {
+    "flipped_triangles": 2,
+    "flipped_pct": 0.0002,
+    "edge_ratio_p01": 0.785,
+    "edge_ratio_p999": 1.614
+   },
+   "19": {
+    "flipped_triangles": 238,
+    "flipped_pct": 0.0187,
+    "edge_ratio_p01": 0.636,
+    "edge_ratio_p999": 2.501
+   },
+   "26": {
+    "flipped_triangles": 988,
+    "flipped_pct": 0.0776,
+    "edge_ratio_p01": 0.584,
+    "edge_ratio_p999": 2.995
+   },
+   "31": {
+    "flipped_triangles": 847,
+    "flipped_pct": 0.0665,
+    "edge_ratio_p01": 0.596,
+    "edge_ratio_p999": 2.891
+   },
+   "34": {
+    "flipped_triangles": 21,
+    "flipped_pct": 0.0016,
+    "edge_ratio_p01": 0.7,
+    "edge_ratio_p999": 2.095
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.883,
+    "edge_ratio_p999": 1.315
+   }
+  },
+  "AMS_HRT_Heart_Tissue_LOD0": {
+   "5": {
+    "flipped_triangles": 67,
+    "flipped_pct": 0.0012,
+    "edge_ratio_p01": 0.773,
+    "edge_ratio_p999": 1.412
+   },
+   "13": {
+    "flipped_triangles": 1194,
+    "flipped_pct": 0.0209,
+    "edge_ratio_p01": 0.746,
+    "edge_ratio_p999": 1.475
+   },
+   "19": {
+    "flipped_triangles": 5759,
+    "flipped_pct": 0.1007,
+    "edge_ratio_p01": 0.481,
+    "edge_ratio_p999": 2.211
+   },
+   "26": {
+    "flipped_triangles": 7697,
+    "flipped_pct": 0.1346,
+    "edge_ratio_p01": 0.392,
+    "edge_ratio_p999": 2.48
+   },
+   "31": {
+    "flipped_triangles": 7340,
+    "flipped_pct": 0.1284,
+    "edge_ratio_p01": 0.403,
+    "edge_ratio_p999": 2.425
+   },
+   "34": {
+    "flipped_triangles": 1941,
+    "flipped_pct": 0.0339,
+    "edge_ratio_p01": 0.548,
+    "edge_ratio_p999": 1.962
+   },
+   "40": {
+    "flipped_triangles": 302,
+    "flipped_pct": 0.0053,
+    "edge_ratio_p01": 0.829,
+    "edge_ratio_p999": 1.307
+   }
+  },
+  "AMS_HRT_Mitral_Annulus": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.958,
+    "edge_ratio_p999": 1.023
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.876,
+    "edge_ratio_p999": 1.11
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.723,
+    "edge_ratio_p999": 1.281
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.664,
+    "edge_ratio_p999": 1.422
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.673,
+    "edge_ratio_p999": 1.307
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.764,
+    "edge_ratio_p999": 1.168
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.915,
+    "edge_ratio_p999": 1.049
+   }
+  },
+  "AMS_HRT_Mitral_Anterior_Leaflet": {
+   "5": {
+    "flipped_triangles": 138,
+    "flipped_pct": 0.125,
+    "edge_ratio_p01": 0.708,
+    "edge_ratio_p999": 1.905
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.823,
+    "edge_ratio_p999": 1.143
+   },
+   "19": {
+    "flipped_triangles": 32,
+    "flipped_pct": 0.029,
+    "edge_ratio_p01": 0.696,
+    "edge_ratio_p999": 1.347
+   },
+   "26": {
+    "flipped_triangles": 57,
+    "flipped_pct": 0.0516,
+    "edge_ratio_p01": 0.661,
+    "edge_ratio_p999": 1.42
+   },
+   "31": {
+    "flipped_triangles": 2,
+    "flipped_pct": 0.0018,
+    "edge_ratio_p01": 0.667,
+    "edge_ratio_p999": 1.293
+   },
+   "34": {
+    "flipped_triangles": 722,
+    "flipped_pct": 0.6541,
+    "edge_ratio_p01": 0.574,
+    "edge_ratio_p999": 1.947
+   },
+   "40": {
+    "flipped_triangles": 31,
+    "flipped_pct": 0.0281,
+    "edge_ratio_p01": 0.705,
+    "edge_ratio_p999": 1.622
+   }
+  },
+  "AMS_HRT_Mitral_Chordae_Tendineae": {
+   "5": {
+    "flipped_triangles": 2,
+    "flipped_pct": 0.0034,
+    "edge_ratio_p01": 0.722,
+    "edge_ratio_p999": 3.356
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.842,
+    "edge_ratio_p999": 1.065
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.642,
+    "edge_ratio_p999": 1.184
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.564,
+    "edge_ratio_p999": 1.233
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.577,
+    "edge_ratio_p999": 1.226
+   },
+   "34": {
+    "flipped_triangles": 7,
+    "flipped_pct": 0.0119,
+    "edge_ratio_p01": 0.58,
+    "edge_ratio_p999": 3.388
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.722,
+    "edge_ratio_p999": 2.802
+   }
+  },
+  "AMS_HRT_Mitral_Posterior_Leaflet": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.861,
+    "edge_ratio_p999": 1.247
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.879,
+    "edge_ratio_p999": 0.984
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.728,
+    "edge_ratio_p999": 0.966
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.67,
+    "edge_ratio_p999": 0.959
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.679,
+    "edge_ratio_p999": 0.96
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.695,
+    "edge_ratio_p999": 1.173
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.846,
+    "edge_ratio_p999": 1.159
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Annulus_Crown": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.959,
+    "edge_ratio_p999": 1.05
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.893,
+    "edge_ratio_p999": 1.194
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.836,
+    "edge_ratio_p999": 1.564
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.817,
+    "edge_ratio_p999": 1.795
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.768,
+    "edge_ratio_p999": 1.781
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.785,
+    "edge_ratio_p999": 1.51
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.901,
+    "edge_ratio_p999": 1.151
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Anterior_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 163,
+    "flipped_pct": 0.2316,
+    "edge_ratio_p01": 0.28,
+    "edge_ratio_p999": 1.652
+   },
+   "19": {
+    "flipped_triangles": 123,
+    "flipped_pct": 0.1748,
+    "edge_ratio_p01": 0.304,
+    "edge_ratio_p999": 1.608
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.954,
+    "edge_ratio_p999": 1.019
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Anterior_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Left_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 90,
+    "flipped_pct": 0.1279,
+    "edge_ratio_p01": 0.276,
+    "edge_ratio_p999": 2.755
+   },
+   "19": {
+    "flipped_triangles": 62,
+    "flipped_pct": 0.0881,
+    "edge_ratio_p01": 0.299,
+    "edge_ratio_p999": 2.671
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.958,
+    "edge_ratio_p999": 1.057
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Left_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Right_Cusp": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 28,
+    "flipped_pct": 0.0398,
+    "edge_ratio_p01": 0.473,
+    "edge_ratio_p999": 1.663
+   },
+   "19": {
+    "flipped_triangles": 19,
+    "flipped_pct": 0.027,
+    "edge_ratio_p01": 0.49,
+    "edge_ratio_p999": 1.625
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.962,
+    "edge_ratio_p999": 1.017
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Pulmonary_Valve_Right_Cusp_Nodule_of_Arantius": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 1.0,
+    "edge_ratio_p999": 1.0
+   }
+  },
+  "AMS_HRT_Tricuspid_Annulus": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.83,
+    "edge_ratio_p999": 1.535
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.883,
+    "edge_ratio_p999": 1.289
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.742,
+    "edge_ratio_p999": 1.679
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.686,
+    "edge_ratio_p999": 1.861
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.705,
+    "edge_ratio_p999": 1.79
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.788,
+    "edge_ratio_p999": 1.564
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.924,
+    "edge_ratio_p999": 1.204
+   }
+  },
+  "AMS_HRT_Tricuspid_Anterior_Leaflet": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.753,
+    "edge_ratio_p999": 2.399
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.876,
+    "edge_ratio_p999": 1.09
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.725,
+    "edge_ratio_p999": 1.212
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.671,
+    "edge_ratio_p999": 1.261
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.673,
+    "edge_ratio_p999": 1.254
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.644,
+    "edge_ratio_p999": 2.358
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.763,
+    "edge_ratio_p999": 2.068
+   }
+  },
+  "AMS_HRT_Tricuspid_Chordae_Tendineae": {
+   "5": {
+    "flipped_triangles": 12,
+    "flipped_pct": 0.0264,
+    "edge_ratio_p01": 0.506,
+    "edge_ratio_p999": 3.247
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.855,
+    "edge_ratio_p999": 1.015
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.677,
+    "edge_ratio_p999": 1.038
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.607,
+    "edge_ratio_p999": 1.05
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.619,
+    "edge_ratio_p999": 1.045
+   },
+   "34": {
+    "flipped_triangles": 25,
+    "flipped_pct": 0.0549,
+    "edge_ratio_p01": 0.432,
+    "edge_ratio_p999": 3.321
+   },
+   "40": {
+    "flipped_triangles": 7,
+    "flipped_pct": 0.0154,
+    "edge_ratio_p01": 0.564,
+    "edge_ratio_p999": 2.763
+   }
+  },
+  "AMS_HRT_Tricuspid_Posterior_Leaflet": {
+   "5": {
+    "flipped_triangles": 1,
+    "flipped_pct": 0.0012,
+    "edge_ratio_p01": 0.68,
+    "edge_ratio_p999": 1.858
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.892,
+    "edge_ratio_p999": 1.126
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.759,
+    "edge_ratio_p999": 1.291
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.707,
+    "edge_ratio_p999": 1.361
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.72,
+    "edge_ratio_p999": 1.337
+   },
+   "34": {
+    "flipped_triangles": 4,
+    "flipped_pct": 0.0049,
+    "edge_ratio_p01": 0.594,
+    "edge_ratio_p999": 1.842
+   },
+   "40": {
+    "flipped_triangles": 1,
+    "flipped_pct": 0.0012,
+    "edge_ratio_p01": 0.695,
+    "edge_ratio_p999": 1.609
+   }
+  },
+  "AMS_HRT_Tricuspid_Septal_Leaflet": {
+   "5": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.797,
+    "edge_ratio_p999": 1.385
+   },
+   "13": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.908,
+    "edge_ratio_p999": 1.082
+   },
+   "19": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.795,
+    "edge_ratio_p999": 1.212
+   },
+   "26": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.754,
+    "edge_ratio_p999": 1.221
+   },
+   "31": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.756,
+    "edge_ratio_p999": 1.208
+   },
+   "34": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.758,
+    "edge_ratio_p999": 1.392
+   },
+   "40": {
+    "flipped_triangles": 0,
+    "flipped_pct": 0.0,
+    "edge_ratio_p01": 0.826,
+    "edge_ratio_p999": 1.278
+   }
+  }
+ },
+ "coronary_gap_change_mm": {
+  "1": {
+   "p50": 0.008,
+   "p99": 0.213,
+   "max": 0.479
+  },
+  "5": {
+   "p50": 0.006,
+   "p99": 0.541,
+   "max": 1.211
+  },
+  "26": {
+   "p50": 0.047,
+   "p99": 0.921,
+   "max": 2.428
+  },
+  "34": {
+   "p50": 0.03,
+   "p99": 0.651,
+   "max": 1.503
+  }
+ }
+}
