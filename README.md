@@ -1,19 +1,52 @@
 # AMS Anatomy
 
-Individual 3D organ models for the AMS notes app, built from scratch in Blender with Python (no downloaded meshes).
-Each organ lives in its own numbered folder and moves through review gates, from outer form to final exports.
+Open 3D models of human organs for anatomy learning, built from scratch in Blender with Python.
+No downloaded or scanned meshes are used: every surface, vessel, valve and motion field is generated
+by the scripts in this repository and checked against published anatomy and physiology references.
 
-## Organs
+The models are made for the AMS anatomy notes app, and they are free to reuse in teaching, apps,
+videos and research under the licenses below.
+
+## What's here
 
 | # | Organ | Status |
 |---|---|---|
-| 001 | Heart | Gate 5 approved (2026-12-19): final exports, beating animation, blood flow and conduction videos |
+| 001 | Heart | Complete through Gate 5 (2026-12-19) |
+
+### 001 Heart
+
+- **Outer anatomy:** chambers, great vessels, coronary arteries and cardiac veins, epicardial fat.
+- **Inner anatomy:** all four valves with leaflets and chordae, papillary muscles, septa, and
+  standard echocardiography section planes (four-chamber, long-axis, short-axis and valve views).
+- **Motion:** one normal sinus rhythm beat at 75 BPM, with valve opening and closing timed to a single clock.
+- **Physiology overlays (in the videos):** illustrative blood flow, conduction, a synthetic ECG,
+  pressure and volume curves, and heart sounds.
+- **Exports for apps and the web:** `.glb` files and lighter `.blend` levels of detail.
+
+The animation is an illustrative, rule-based teaching model. Blood flow is kinematic, not computational
+fluid dynamics, and the ECG, pressures and sounds are textbook-shaped and synthetic. It is not a clinically
+validated simulation. See `AMS_Anatomy/001_Heart/12_Validation/AMS_Heart_Validation_Report.md` for what
+was checked and how, and `AMS_Heart_Evidence_Registry.csv` for each value and its source.
+
+## Using the files
+
+| You want | Use |
+|---|---|
+| A light model for a web page or app | `11_Exports/Final_v008/AMS_Heart_Optimized.glb` (2K textures) |
+| The beating heart in a glTF viewer | `11_Exports/Final_v008/AMS_Heart_Animated.glb` (morph targets, 0.8 s loop) |
+| An editable model in Blender | `11_Exports/Final_v008/AMS_Heart_LOD1_Interactive.blend` or `AMS_Heart_LOD2_Optimized.blend` |
+| Full-detail masters (up to 460 MiB) | The files attached to this repository's [Releases](../../releases) |
+| Rendered stills and videos | `10_Final_Renders/` |
+| To rebuild or change the model | `13_Source_Code/` (Blender 5.3 Python scripts) |
+
+All paths above are inside `AMS_Anatomy/001_Heart/`. The exports folder has its own README
+with triangle counts and what glTF can and can't carry.
 
 ## Folder layout (per organ)
 
 | Folder | What it holds |
 |---|---|
-| `01_References` | Reference sheets the model is checked against |
+| `01_References` | Notes on the references used (the reference sheets themselves are kept outside this repository) |
 | `02_Anatomical_Research` | Coordinate system and the reference dimensions used |
 | `03_Geometry` | Generated surfaces and vessel paths (marching-cubes `.npz`, path `.pkl`) |
 | `04_High_Resolution_Master` | Blender master files by version |
@@ -23,37 +56,37 @@ Each organ lives in its own numbered folder and moves through review gates, from
 | `08_Animation` | Motion fields, physiology timeline, animation reports |
 | `09_Rendered_Previews` | Previews (empty so far) |
 | `10_Final_Renders` | Approved stills and videos for each gate |
-| `11_Exports` | Final `.blend` LODs and `.glb` files for the app |
+| `11_Exports` | Final `.blend` levels of detail and `.glb` files |
 | `12_Validation` | Validation reports, anatomical and evidence registries |
-| `13_Source_Code` | The Blender Python scripts that build, animate, render and export the model |
+| `13_Source_Code` | Python scripts that build, animate, render and export the model |
 | `14_Checkpoints` | Approved and candidate snapshots at each gate, with manifests |
 
-Start with `AMS_Anatomy/001_Heart/11_Exports/Final_v008/README.md` for the exported files, and
-`AMS_Anatomy/001_Heart/12_Validation/AMS_Heart_Validation_Report.md` for what the model is and is not.
+## How each organ is built
 
-## Files not stored in this repository
+Each organ moves through review gates, and nothing goes forward until the gate is approved:
 
-GitHub refuses single files over 100 MiB, so these are kept in the project folder only (`.gitignore` lists them).
+1. **Gate 1:** outer form and proportions
+2. **Gate 2:** inner anatomy and section views
+3. **Gate 3:** surface detail and materials
+4. **Gate 4:** motion
+5. **Gate 5:** physiology overlays and final exports
 
-| File | Size |
-|---|---|
-| `001_Heart/11_Exports/Final_v008/AMS_Heart_LOD0_Master.blend` | 459.5 MiB |
-| `001_Heart/11_Exports/Final_v008/AMS_Heart_HighResolution.glb` | 443.8 MiB |
-| `001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v005_uv.blend` | 400.8 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_uv_Gate3_APPROVED_2026-12-16.blend` | 400.8 MiB |
-| `001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v005.blend` | 321.9 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_Gate3_APPROVED_2026-12-16.blend` | 321.9 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_DetailPass_candidate_2026-12-16.blend` | 321.9 MiB |
-| `001_Heart/04_High_Resolution_Master/AMS_Heart_CrossSections_v003.blend` | 195.8 MiB |
-| `001_Heart/04_High_Resolution_Master/AMS_Heart_LOD0_Master_v003.blend` | 195.8 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_CrossSections_v003_Gate2_APPROVED_2026-12-16.blend` | 195.8 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003b_Gate2_APPROVED_2026-12-16.blend` | 195.8 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003b_Gate2_candidate.blend` | 195.8 MiB |
-| `001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003_Gate2_candidate.blend` | 195.8 MiB |
-| `001_Heart/08_Animation/Motion_Fields_v006/AMS_HRT_Heart_Tissue_LOD0.npz` | 144.9 MiB |
-| `001_Heart/08_Animation/Motion_Fields_v007/AMS_HRT_Heart_Tissue_LOD0.npz` | 130.9 MiB |
-| `001_Heart/08_Animation/Motion_Fields_v006/AMS_HRT_Coronary_Arteries_LOD0.npz` | 106.3 MiB |
-| `001_Heart/08_Animation/Motion_Fields_v007/AMS_HRT_Coronary_Arteries_LOD0.npz` | 106.3 MiB |
+## Large files
 
-The lighter app-ready exports (`AMS_Heart_LOD1_Interactive.blend`, `AMS_Heart_LOD2_Optimized.blend`,
-`AMS_Heart_Optimized.glb`, `AMS_Heart_Animated.glb`) are in the repository.
+GitHub limits single files in a repository to 100 MiB. The 17 files above that size (high-resolution
+masters, checkpoints, the 444 MiB high-resolution GLB and four motion-field files) are attached to the
+repository's [Releases](../../releases) instead, and `.gitignore` lists their paths. Some checkpoint files
+are byte-identical copies of a master; the release notes say which.
+
+## Roadmap
+
+The heart is the first organ. More organs will follow in the same numbered folder structure, each going
+through the same five gates.
+
+## License
+
+- **Code** (`AMS_Anatomy/*/13_Source_Code/`): MIT License, see [`LICENSE`](LICENSE).
+- **Models, data, textures, renders, videos and documentation** (everything else, including release
+  files): Creative Commons Attribution 4.0 International, see [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).
+
+Suggested credit: "AMS Anatomy" by AMS (github.com/amsonppt/ams-anatomy), licensed under CC BY 4.0.

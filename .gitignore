@@ -26,3 +26,8 @@ AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v003b_Gate2_candidate.blend
 AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_DetailPass_candidate_2026-12-16.blend
 AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_Gate3_APPROVED_2026-12-16.blend
 AMS_Anatomy/001_Heart/14_Checkpoints/AMS_Heart_LOD0_v005_uv_Gate3_APPROVED_2026-12-16.blend
+
+# Reference material kept outside the public repository
+AMS_Anatomy/*/01_References/*
+!AMS_Anatomy/*/01_References/README.md
+AMS_Anatomy/001_Heart/10_Final_Renders/Gate3_v005/AMS_Heart_v005_Compare_External_vs_Reference.png
