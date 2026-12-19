@@ -35,7 +35,7 @@ was checked and how, and `AMS_Heart_Evidence_Registry.csv` for each value and it
 | A light model for a web page or app | `11_Exports/Final_v008/AMS_Heart_Optimized.glb` (2K textures) |
 | The beating heart in a glTF viewer | `11_Exports/Final_v008/AMS_Heart_Animated.glb` (morph targets, 0.8 s loop) |
 | An editable model in Blender | `11_Exports/Final_v008/AMS_Heart_LOD1_Interactive.blend` or `AMS_Heart_LOD2_Optimized.blend` |
-| Full-detail masters (up to 460 MiB) | The files attached to this repository's [Releases](../../releases) |
+| Full-detail masters (up to 460 MiB) | Not in this repository yet, see Large files below |
 | Rendered stills and videos | `10_Final_Renders/` |
 | To rebuild or change the model | `13_Source_Code/` (Blender 5.3 Python scripts) |
 
@@ -73,10 +73,11 @@ Each organ moves through review gates, and nothing goes forward until the gate i
 
 ## Large files
 
-GitHub limits single files in a repository to 100 MiB. The 17 files above that size (high-resolution
-masters, checkpoints, the 444 MiB high-resolution GLB and four motion-field files) are attached to the
-repository's [Releases](../../releases) instead, and `.gitignore` lists their paths. Some checkpoint files
-are byte-identical copies of a master; the release notes say which.
+GitHub limits single files in a repository to 100 MiB. 17 files are above that size: the full-detail
+`.blend` masters and their checkpoints (196 to 460 MiB), the 444 MiB high-resolution GLB, and four
+motion-field `.npz` files. They are not in this repository yet, and `.gitignore` lists their paths.
+Everything in `11_Exports/Final_v008/` except `AMS_Heart_LOD0_Master.blend` and `AMS_Heart_HighResolution.glb`
+is here, and the scripts in `13_Source_Code/` rebuild the rest.
 
 ## Roadmap
 
@@ -86,7 +87,6 @@ through the same five gates.
 ## License
 
 - **Code** (`AMS_Anatomy/*/13_Source_Code/`): MIT License, see [`LICENSE`](LICENSE).
-- **Models, data, textures, renders, videos and documentation** (everything else, including release
-  files): Creative Commons Attribution 4.0 International, see [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).
+- **Models, data, textures, renders, videos and documentation** (everything else): Creative Commons Attribution 4.0 International, see [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).
 
 Suggested credit: "AMS Anatomy" by AMS (github.com/amsonppt/ams-anatomy), licensed under CC BY 4.0.
